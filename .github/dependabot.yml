@@ -1,0 +1,38 @@
+version: 2
+# Update PRs are turned off (open-pull-requests-limit: 0): dependencies are
+# upgraded in the development repository and arrive here with each release.
+updates:
+  - package-ecosystem: npm
+    directory: /
+    target-branch: develop
+    schedule:
+      interval: weekly
+      day: monday
+    open-pull-requests-limit: 0
+    commit-message:
+      prefix: chore(deps)
+    groups:
+      # Security fixes are opened as soon as an advisory is published,
+      # grouped so one PR fixes all alerts for the same week.
+      security:
+        applies-to: security-updates
+        patterns: ['*']
+      runtime-minor-patch:
+        dependency-type: production
+        update-types: [minor, patch]
+      dev-minor-patch:
+        dependency-type: development
+        update-types: [minor, patch]
+    # Major versions arrive as individual PRs; review their changelogs before merging.
+
+  - package-ecosystem: github-actions
+    directory: /
+    open-pull-requests-limit: 0
+    target-branch: develop
+    schedule:
+      interval: monthly
+    commit-message:
+      prefix: chore(ci)
+    groups:
+      actions:
+        patterns: ['*']

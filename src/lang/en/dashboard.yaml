@@ -1,0 +1,27 @@
+dashboard:
+  title: '{{ IRC }}s Oversight & Compliance'
+  chart:
+    title: Pending {{ IRC }} Application
+    btnText: Review {{ IRC }} Application
+    newIrc: New {{ IRC }}s
+    onboarding: Onboarding
+    renewal: Renewal
+  detailBox:
+    nonCompliancePending:
+      title: Non-Compliant {{ IRC }}s Pending Approval
+      btnText: View all
+      desc: Non-Compliant {{ IRC }}s Pending Approval
+    nonComplianceActive:
+      title: Non-Compliant Active {{ IRC }}s
+      btnText: View all
+      desc: Non-Compliant Active {{ IRC }}s
+    member:
+      title: New Members
+      btnText: Review
+      desc: new members added to {{ IRC }}s.
+      subDesc: Check compliance as needed.
+    physicalVisit:
+      title: Next Scheduled Physical Visits
+      btnText: View
+  update:
+    title: Updates worth your attention

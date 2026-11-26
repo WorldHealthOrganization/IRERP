@@ -1,0 +1,45 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+eslint-report.html
+.idea
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Internal plans and reports (never published)
+docs/internal/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln0
+*.sw?
+*.zip
+
+.deploy.sh
+.env.production
+Todo.md
+TODO.md
+.env
+coverage
+ai/*
+
+# Generated files
+packages.txt
+*.tsbuildinfo
+
+# SBOM output (scripts/sbom/generate.sh)
+/sbom/

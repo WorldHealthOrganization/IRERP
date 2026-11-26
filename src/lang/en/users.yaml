@@ -1,0 +1,350 @@
+login:
+  validations:
+    emailRequired: Email is required
+    emailInvalid: The email address format is invalid. Please enter a valid email.
+    passwordInvalid: Password must be at least 8 characters long and contain at least one uppercase letters, one lowercase letter, one number, and one special characte
+    passwordSpace: Password cannnot contain spaces.
+  content:
+    title: Log in or sign up in seconds
+    description: Enter your email to continue. We'll check if you already have an account or guide you to create one.
+    email: Your Email Address
+    emailPlaceholder: Enter your email
+    emailHelperText: We'll check if you have an account or help you create one
+    password: Password
+    passwordPlaceholder: Enter password
+    forgotPassword: Forgot your password?
+    dontHaveAccount: Don't have an account?
+    continue: Continue
+    signUp: Sign Up
+    login: Log in
+    loginError: Error
+    footerContent: By continuing, you agree to Ethics Platform's <Link1 to="/terms-of-use">Our Terms of Service</Link1> and <Link2 to="/privacy-policy">Privacy Policy</Link2>
+  passwordPage:
+    title: Welcome back!
+    description: You're signing in with <strong>{{email}}</strong>
+    description2: Not your email? <Link to="/get-started">Use a different email</Link>
+
+register:
+  title: Looks like you're new here!
+  description: Start your journey with the Ethics Platform. Create an account for <Link>{{ registerEmail }}</Link> to:<li>Submit research protocols through the system.</li><li>Participate in institutional research or ethics committees.</li>
+  footer: By signing up, you agree to Ethics Platform's <Link1 to="/terms-of-use">Our Terms of Service</Link1> and <Link2 to="/privacy-policy">Privacy Policy.</Link2>
+  form:
+    label:
+      first_name: First Name
+      last_name: Last Name
+      middle_name: Middle Name <Text>(optional)</Text>
+      email: Email
+      password: Password
+      confirm_password: Confirm Password
+      submit: Create Account
+    placeholder:
+      first_name: Write your first name
+      last_name: Write your last name
+      middle_name: Write your middle name
+      email: Write your email
+      password: Create your password
+      confirm_password: Retype your password
+    validations:
+      firstName: First name is required
+      first_name: First name is required
+      MaxFirstName: The first name exceeds the maximum allowed length of 50 characters. Please enter a shorter name.
+      noLeadingTrailingSpaces: Leading or trailing spaces are not allowed.
+      noConsecutiveSpaces: Consecutive spaces are not allowed.
+      charCheck: Field can only contain alphabetic characters (A–Z, a–z).
+      MaxMiddleName: The middle name exceeds the maximum allowed length of 50 characters. Please enter a shorter name.
+      lastName: Last name is required
+      MaxLastName: The last name exceeds the maximum allowed length of 50 characters. Please enter a shorter name.
+      email: Email is required
+      emailInvalid: Email must be in the format of example@example.com
+      password: Your password must be 8-20 characters long, include at least one uppercase letter, one special character, and one number.
+      passwordRequired: Password is required
+      passwordMinLength: Password must be at least 8 characters long
+      passwordMaxLength: Password must be at most 20 characters long
+      passwordNumber: Password must contain at least one number
+      passwordNoSpaces: Password cannot contain spaces
+      passwordUppercase: Password must contain at least one uppercase letter.
+      passwordLowercase: Password must contain at least one lowercase letter.
+      confirmPasswordRequired: Confirm Password is required
+      passwordSpecial: Password must contain at least one special character
+      confirmPassword: Passwords do not match. Please try again.
+
+user:
+  validations:
+    firstName: First name is required
+    lastName: Last name is required
+    gender: Select your gender
+    password: Your password must be 8-20 characters long, include at least one uppercase letter, one special character, and one number.
+    confirmPassword: Passwords do not match
+    password_mismatch: Confirm password doesn't match the new password. Please re-enter.
+    phoneNumber: Phone number is required
+    phoneNumberInvalid: Phone number must be at least 11 characters long
+    nationality: Nationality is required
+    dateOfBirth: Date of birth is required
+    country: Country is required
+    state: State is required
+    city: City is required
+    streetAddress: Street address is required
+    addressLine: Address line is required
+    email: Email is required
+    emailInvalid: Email must be in the format of example@example.com
+    institute: Institute is required
+    instituteMax: Institute name should not exceed 155 characters
+    streetAddressMax: Street address should not exceed 155 characters
+    instituteName: Institute name is required
+    currentStatus: Current status is required
+    degreeProgram: Degree program is required
+    affiliatedDepartment: Affiliated department is required
+    willExternalReviewer: This field is required
+    highestEducationDegree: Degree is required
+    technicalExpertise: Technical Expertise is required
+    currentStatusWithinInstitution: Current status within institution is required
+    accountHolderName: Account holder name is required
+    bankName: Bank name is required
+    branchName: Branch name is required
+    accountNumber: Account number is required
+    accountNumberInvalid: Account number must contain only digits
+    accountNumberTooLong: Account number cannot exceed 30 digits
+    accountType: Select an account type
+    panNumber: PAN number is required
+    panNumberInvalid: PAN number must be exactly 9 digits
+    typeOfTrainingsAndCertificate: Training/Certificate is required
+    fieldOfStudy: Field of study is required
+    institutionName: Institution name is required
+    designation: Designation is required
+    degree: Degree is required
+    publicationName: Publication name is required
+address:
+  temporary: Current Address
+  permanent: Permanent Address
+  country: Country
+  state: State
+  city: District/City
+  streetAddress: Address
+  streetAddressPlaceholder: ex. House no.12, Lincoln Road, ABC Tole, Kalanki-12,Kathmandu 44600
+  isDifferentAddress: Permanent address is different
+  roomNo: Room no.
+  roomNoPlaceholder: ex. 120A
+
+emailValidation:
+  content:
+    title: Your Email has been Successfully Verified!
+    text: Thank you for verifying your email.
+    description: Let's complete your profile to unlock the full potential of the platform.
+    button: Complete your profile
+    dividerMessage: Completing your profile helps us tailor the platform to your needs and allows you to fully access all features.
+    footerContent: Need help? Contact our <Link> Support Team </Link>
+passwordSuccess:
+  content:
+    title: Your Password has been reset successfully.
+    text: You can now log in using your new password.
+    button: Go to Login
+    footerContent: Need help? Contact our <Link>Support Team</Link>
+
+passwordReset:
+  title: A password reset link has been sent to your registered email.
+  emailMassage: Please check your inbox
+  btnText: Resend Password Reset Link
+  dividerMessageWithTime: Didn't receive the verification link? You can resend the verification link in {{timeLeft}} seconds.
+  dividerMessage: Didn't receive the link? <Button>Resend Verification Link</Button>
+  footerMessage: Need help? Contact our <Link>Support Team</Link>.
+expireLink:
+  content:
+    title: Your Verification Link Has Expired
+    resetPasswordTitle: Your Password Reset Link Has Expired
+    description: The link you used to verify your email is no longer valid.
+    resetPasswordDescription: The link you used to reset your password is no longer valid.
+    detailedDescription: For your security, verification links are only valid for 48 hours. It seems your link has expired, but no worries, you can request a new one below.
+    resetPasswordDetailedDescription: For your security, reset password links are only valid for {{time}}. It seems your link has expired, but no worries, you can request a new one below.
+    button: Resend Verification Link
+    goToLoginBtn: Go to Login
+    dividerMessageWithTime: You can resend the verification link in {{ timeLeft }}
+    dividerMessage: The new link will be sent to <u>{{email}}</u>. If you need to update your email, please contact our support team.
+    footerContent: Need help? Contact our <Link>Support Team</Link>
+
+accountVerify:
+  content:
+    title: Verify your account
+    description: A verification link has been sent to <Text>{{email}}</Text>. Please check your email and click the link to continue.
+    dividerMessageWithTime: Didn't receive the email? You can resend the verification link in {{timeLeft}} seconds.
+    dividerMessage: Didn't receive the email? <Button>Resend Verification Link</Button>
+    emailtxt: Didn't receive the email?
+    footer: Need help? Contact our <Link>Support Team</Link>
+    btnText: Resend Verification Link
+
+forgotPassword:
+  footerContent: By continuing, you agree to Ethics Platform's <Link1 to="/terms-of-use">Our Terms of Service</Link1>  and <Link2 to="/privacy-policy">Privacy Policy.</Link2>
+
+  btnText: Send Reset Link
+  inputlabel: Enter Your Email address
+  inputPlaceHolder: Enter your email
+  emailInvalid: The email address format is invalid. Please enter a valid email.
+
+verifyPasswordReset:
+  title: Reset Password
+  createpassword: New Password
+  confirmpassword: Confirm Password
+  placeholder: Create a Password
+  btnText: Reset Password
+
+otpEmail:
+  title: Verify your Email
+  description: We have sent a One-time Password(OTP) to your registered email address {{ email }}.
+  subText: Enter the code below to complete the login process.
+  btnText: Verify Code
+  information: This code is only valid for 10 minutes. Please check your inbox and spam folder
+  additionalInfo: The OTP is valid for 10 minutes. Please check your inbox and spam folder.
+  dividerMessage: Haven't receive the OTP? You can resend the code after {{ timeLeft }}
+  footerContent: By continuing, you agree to Ethics Platform's <Link1 to="/terms-of-use">Our Terms of Service</Link1> and <Link2 to="/privacy-policy">Privacy Policy.</Link2>
+
+  resendBtn: Resend Code
+
+userProfile:
+  registerd_on: Registered on
+  download_cv: Download CV
+  bank_details_not_added: No bank account information added
+  add_bank_details: Add bank account information
+  show_bank_details: Show account and PAN numbers
+  hide_bank_details: Hide account and PAN numbers
+  sectionTitle:
+    personal_details: Personal Details
+    professional_info: Professional Information
+    education_expertise: Education & Technical Expertise
+    irc_membership: '{{ IRC }} Membership'
+    bank_details: Bank Account Information
+  sectionSubTitle:
+    current_address: Current Address
+    institute_details: Institute Details
+    highest_educational_qualification: Highest Educational Qualification Completed
+    By providing this information, you agree to our <Link1 to="/terms-of-use">Our Terms of Service</Link1> and <Link2 to="/privacy-policy">Privacy Policy.</Link2>technical_expertise: Technical Expertise
+    training_certification: Training & Certification
+    signature: Signature
+    languages: Languages
+    publications: Publications
+    government_id: Government ID
+    orcid: ORCID
+    external_reviewer: Willingness to act as External Reviewer
+    technical_expertise: Technical Expertise
+  label:
+    full_name: Full Name
+    email: Email
+    sex: Sex
+    phone: Phone
+    date_of_birth: Date of Birth
+    nationality: Nationality
+    country: Country
+    previous_experience: Previous Experience
+
+    field_of_study: Field of Study
+    state: State
+    district: District
+    address: Address
+    institue_affiliation: Institute Affiliation
+    current_status_within_institution: Current Status Within the institution
+    official_designation: Official Designation
+    department_affiliation: Department Affiliation
+    institution: Institution
+    type_of_training: Type of Training/Certificate
+    publication_name: Publication Name
+    yes: Yes
+    no: No
+    willing_to_serve: Willing to serve
+    not_willing_to_serve: Not willing to serve
+verifyToken:
+  title: Verifying Token...
+
+completeProfile:
+  title: Complete Your Profile
+  description: Completing your profile helps us tailor the platform to your needs, enables the generation of your CV, and is required to submit protocols for review by any committee or to function as part of an institutional research or ethics committee.
+  footerContent: By providing this information, you agree to our <Link1 to="/terms-of-use">Terms of Use</Link1> and <Link2 to="/privacy-policy">Privacy Policy</Link2>
+  steps:
+    personalInfo:
+      title: Personal Details
+      gender: Gender
+      male: Male
+      female: Female
+      other: Other
+      nationality: Nationality
+      phoneNumber: Phone Number
+      governmentId:
+        label: Upload Government ID
+        desc: Please upload a clear image or scanned copy of your official government-issued identification (e.g., passport, driver's license, or national ID card). Ensure that all details are visible and legible.
+      signature:
+        label: Upload Signature
+        desc: Please upload a clear image or scanned copy of your signature. Ensure that it is written on a plain background and is clearly visible and legible.
+
+    professionalInfo:
+      title: Professional Information
+      description: Tell us about your professional affiliations and background.
+      is_affiliated_with_institution: Are you affiliated with any institutions?
+      institutionDetail: Institution Details
+      country: Country
+      state: State
+      city: District/City
+      institutions: Institutions
+      institutionName: Institution Name
+
+    educationAndExpertise:
+      title: Education and Technical Expertise
+      description: Share your academic background and technical expertise to help tailor your experience and determine your eligibility for specific roles within the platform.
+      programName: Field of Study <Text>(optional)</Text>
+      uploadLabel: Upload Proof of Completion <Text>(optional)</Text>
+      technicalExpertise: Technical Expertise
+      orcid: ORCID
+      externalReviewer: I am willing to serve as an external reviewer
+      externaLReviewerWarning: Please complete your technical expertise and training details to indicate willingness to serve as a reviewer.
+      trainingFilePlaceholder: Upload Proof of Completion
+      technicalExpertisePlaceholder: Select Technical Expertise
+      orcidPlaceholder: https://orcid.org/xxxx-xxxx-xxxx-xxxx\
+      sectionTitle:
+        highest_educational_qualification_completed: Highest Educational Qualification Completed
+        technical_expertise: Technical expertise
+        education_expertise: Education & Technical Expertise
+        training_and_certificates: Training & Certificates
+        language_and_proficiencies: Languages & Proficiencies
+        publications: Publications
+      buttonLabel:
+        add_education: Add Education
+        back: Back
+        complete_your_profile: Complete Your Profile
+        continue: Continue
+        addTraining: Add Training/Certificate
+        addLanguage: Add Language
+        add: Add
+      trainingsAndCertificates:
+        type_of_training_certificate: Type of Training/Certificate
+        trainingCertificatePlaceholder: Select Training/Certificate
+      languages:
+        proficiencyPlaceholder: Select Proficiency
+        languagePlaceholder: Enter Language
+    bankDetails:
+      title: Bank Account Information
+      description: Add the bank account where you would like to receive payment for your review work.
+      toggle: Add Bank Account Information
+      disclaimer: These details will be used to process payment for your review work when you are assigned as a reviewer of research protocols through IRERP. Please ensure the information matches your bank account details.
+      accountHolderName: Account Holder Name
+      bankName: Bank Name
+      branchName: Branch Name
+      accountNumber: Account Number
+      accountType: Account Type
+      accountTypes:
+        savings: Savings
+        current: Current
+        other: Other
+      panNumber: PAN Number
+      panNumberPlaceholder: 9-digit PAN number
+      back: Back
+      finish: Complete Your Profile
+      saved: Your bank account information has been saved
+      removed: Your bank account information has been removed
+    ircMembership:
+      title: '{{ IRC }} Membership'
+      desc: View and update your past and current Institutional Review Committee (IRC) memberships
+
+accountManagement:
+  title: Account Management
+  description: Make changes to your account
+  email: Email
+  currentPassword: Current Password
+  newPassword: New Password
+  confirmPassword: Confirm New Password
+  buttonLabel: Update

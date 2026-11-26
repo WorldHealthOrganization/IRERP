@@ -1,0 +1,178 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --input-asterisk-color: #7e869a;
+}
+
+.ProseMirror table,
+.ProseMirror table th,
+.ProseMirror table td {
+  border: calc(0.0625rem * var(--mantine-scale)) solid
+    var(--mantine-color-gray-3);
+  border-collapse: collapse;
+}
+.ProseMirror table th {
+  padding: 0.5rem;
+}
+.ProseMirror table td {
+  padding: 0.25rem 0.5rem;
+}
+
+.mantine-Container-root {
+  border-radius: 16px !important;
+}
+
+ul {
+  @apply list-disc pl-8;
+}
+
+ol {
+  @apply list-decimal pl-8;
+}
+.custom-pillsList-override.mantine-MultiSelect-pillsList {
+  padding-left: 0 !important;
+}
+
+.grecaptcha-badge {
+  visibility: hidden;
+}
+
+.mantine-MultiSelect-inputField {
+  min-width: 0px !important;
+}
+
+.mantine-MultiSelect-pillsList {
+  flex-direction: row-reverse;
+}
+
+.mantine-MultiSelect-dropdown {
+  min-width: fit-content !important;
+}
+
+/* rc-tree select */
+.rc-tree .rc-tree-treenode {
+  margin-bottom: 6px;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+
+.rc-tree .rc-tree-treenode span.rc-tree-switcher {
+  display: inline-block;
+  background: none !important;
+}
+
+.rc-tree .rc-tree-treenode span.rc-tree-checkbox {
+  display: inline-flex;
+  background-image: none !important;
+  border-radius: var(--mantine-radius-sm) !important;
+  height: 20px !important;
+  width: 20px !important;
+  border: 1px solid var(--mantine-color-gray-4) !important;
+  margin-right: 8px;
+}
+
+.rc-tree .rc-tree-treenode span.rc-tree-checkbox-disabled {
+  display: none !important;
+}
+
+.rc-tree .rc-tree-treenode span.rc-tree-checkbox[aria-checked='true'] {
+  background-color: var(--mantine-color-blue-6);
+  align-items: center;
+  justify-content: center;
+  border-color: var(--mantine-color-blue-6);
+}
+.rc-tree .rc-tree-treenode span.rc-tree-checkbox[aria-checked='true']::before {
+  content: '✓';
+  inset: 0;
+  color: white;
+  font-size: 18px;
+}
+
+.rc-tree .rc-tree-treenode span.rc-tree-checkbox[aria-checked='mixed'] {
+  background-color: var(--mantine-color-blue-6);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-color: var(--mantine-color-blue-6);
+}
+.rc-tree .rc-tree-treenode span.rc-tree-checkbox[aria-checked='mixed']::before {
+  content: '-';
+  color: white;
+  font-size: 18px;
+}
+.required-asterisk {
+  color: red;
+}
+.bg-gradient-peach {
+  background-image: linear-gradient(
+    to top,
+    #fce5e4 0%,
+    #fce5e4 0%,
+    #ffffff00 70%
+  );
+  border-radius: 6px; /* md */
+}
+
+.bg-gradient-blue {
+  background-image: linear-gradient(
+    to top,
+    #ffffff00 0%,
+    #e3eafd 0%,
+    #ffffff00 70%
+  );
+  border-radius: 6px;
+}
+
+.bg-gradient-green {
+  background-image: linear-gradient(
+    to top,
+    #ffffff00 0%,
+    #d1fae4 0%,
+    #ffffff00 70%
+  );
+  border-radius: 6px;
+}
+.custom-card-border {
+  border: 1px solid #eeb087 !important;
+  margin-bottom: 5px;
+}
+
+/* Research Registry Detail - Print Styles */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  .research-registry-detail {
+    padding: 0 !important;
+    background: #fff !important;
+  }
+
+  .research-registry-detail .mantine-Paper-root {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+  }
+
+  .research-registry-detail .mantine-Container-root {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+
+  body {
+    font-size: 11pt;
+    color: #000;
+    background: #fff;
+  }
+
+  .mantine-Badge-root {
+    border: 1px solid #ccc;
+  }
+
+  .mantine-Divider-root {
+    border-color: #ddd !important;
+  }
+}

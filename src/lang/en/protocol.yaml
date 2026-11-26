@@ -1,0 +1,2300 @@
+protocols:
+  steps:
+    aboutYourResearch:
+      title: About Your Research
+      desc: Help us understand the scope and purpose of your research. This summary information helps reviewers assess your protocol and supports national-level research analytics.
+      inputs:
+        scientificTitle:
+          label: Scientific Title
+          placeholder: e.g. Efficacy of Low-Dose Aspirin in Diabetic Patients (ELDAP Study)...
+          description: Scientific title of the study as stated in the protocol submitted for funding and ethical review; Include the trial acronym if applicable. Provide a clear, self-explanatory title that is specific to the study and reflects its main objective.
+          helperText: As appears in funding or ethics submissions. Acronyms encouraged for clinical trials. Must be between 10 to 300 characters.
+        publicTitle:
+          label: Public Title
+          placeholder: Evaluating the Benefits of Taking Low-Dose Aspirin for Diabetic Patients
+          description: Provide a clear, simple title in plain language that identifies the trial design, population, and interventions. Avoid technical jargon so the public can easily understand it, and keep it between 10 and 300 characters.
+          helperText: Keep it simple and jargon-free. This is what the public will see. Must be between 10 to 300 characters.
+      proposolAbstract:
+        title: Proposal Summary
+        inputs:
+          introduction:
+            label: Introduction
+            placeholder: e.g., This study investigates the rising incidence of antibiotic resistance in urban Nepal and explores contributing behavioral and systemic factors.
+            desc: Briefly describe the context and rationale behind the research. What problem does it aim to address, and why is this study important?
+            helperText: Keep it under 50 words.
+          studyObjective:
+            label: Study Objectives
+            desc: State the main aims or hypotheses of the study. What are the research questions or goals you intend to investigate?
+            placeholder: e.g., To assess the effectiveness of community health interventions in reducing the misuse of antibiotics.
+            helperText: Keep it under 50 words.
+          studyMethod:
+            label: Study Methods
+            desc: Summarize the study design, population, key procedures, and how data will be collected and analyzed.
+            placeholder: e.g., A mixed-methods study using surveys, interviews, and clinical data from 5 urban health centers.
+            helperText: Keep it under 50 words.
+          expectedOutcome:
+            label: Expected Outcomes
+            placeholder: e.g., We expect to identify key behavior change factors and develop evidence-based guidelines for improving antibiotic use.
+            desc: Describe the expected results of the research. What impact or value do you anticipate the findings will bring?
+            helperText: Keep it under 50 words.
+      introduction:
+        title: Introduction
+        inputs:
+          backgroundAndRationale:
+            label: Background and Rationale
+            placeholder: Type here...
+            description: Provide an overview of the problem’s relevance, summarize past studies and key findings, and clearly state the new aspect explored and its link to the methodology.
+          objectives:
+            label: Study Objectives/Hypothesis
+            placeholder: Type here...
+            description: Assess if the main objective clearly captures the core focus of the study and specify the particular issues that will be measured or evaluated to achieve it.
+      researchDomain:
+        inputs:
+          researchDomain:
+            placeholder: e.g. Non-Communicable Diseases, Health Systems
+            label: Research Domain
+            helperText: Select as many as applicable
+            description: 'Main area(s) of research, based on five key domains: communicable diseases, non-communicable diseases, maternal/child/nutrition, health systems, and injuries.'
+          researchArea:
+            placeholder: Start typing to find a relevant area...
+            label: Research Area
+            helperText: Select as many as applicable
+            description: 'Specific topic(s) the study focuses on, chosen from a list of research areas such as communicable and non-communicable diseases, maternal and child health, mental health, environmental health, health systems, traditional medicine, and other specialized fields.'
+          healthConditionStudy:
+            label: Health Condition(s) Studied
+            desc: Does your research focus on particular diseas(es) or condition(s). This may include a procedure or a diagnosis which targets a particular diseas(es).If your research doesn't focus on a particular disease or health condition, please make it applicable. For example, your research focuses on overall human resources, health financing, or infection control, which is not health condition specific. Please select this field as not applicable.
+            placeholder: Search using ICD-11 codes or keywords
+          procedureCoding:
+            label: Procedure Studied
+            desc: Does your research evaluate or study any specific health care procedure(surgery, screening procedure, anesthesia, etc.)? This may include a procedure or a diagnosis that targets a particular disease (es).
+            placeholder: Search using ICD-10 codes or keywords
+          keywords:
+            label: Keywords
+            desc: Add words or phrases that describe your study and make it easier for the public to find, such as key topics, health conditions, or target groups.
+            placeholder: type...
+            helperText: Maximun 5–6 keywords or short phrases, separated by commas(,)
+      secondaryIdentify:
+        title: Secondary Identifying Numbers <Text>(optional)</Text>
+        desc: Any identification number assigned to the study by external organizations, such as a Universal Trial Number (UTN), sponsor-issued ID, or registration numbers from other registries, funding bodies, or ethics review committees.
+        inputs:
+          issuingAuthority:
+            label: Issuing Authority
+            desc: Enter the name of the organization or registry that issued the identifier.
+            placeholder: e.g., ClinicalTrials.gov, NHRC
+          identifyNumber:
+            label: Identifier Number
+            desc: Enter the unique number/code issued by the authority.
+            placeholder: e.g., NCT04512345 or 2024-ETH-7890
+        btnText: Add secondary ID number
+    researchTeams:
+      title: Research Team & Contact Info
+      desc: Tell us who’s involved in your research. If your team members are registered on the platform, most fields will auto-fill to save you time.
+      userSearch:
+        helperText: If the research team member is registered on the platform, search and select them by name or email.
+      studentResearch:
+        title: Is this Student Research?
+        viewLabel: Student Research
+      researchRoleSelector:
+        inputs:
+          rolePurposed:
+            label: What is your role in the proposed research?
+            placeholder: Principal Investigator / PI
+            description: Select your role in the proposed research from the dropdown list. If your role is not listed, choose "Others" and specify.
+          rolePurposeOther:
+            label: If you have selected others, Please specify your role.
+            placeholder: ...
+      studentResearchInfo:
+        inputs:
+          isStudentResearch:
+            description: Indicate whether this study is being conducted as part of a student research project
+          institution:
+            label: Institution
+            desc: Enter the name of the institution where you are pursuing the academic degree for which this research is being conducted.
+            placeholder: Insight Genomics Research Group
+          country:
+            label: Country of Institution
+          academicDegree:
+            label: Academic Degree
+            placeholder: Select degree program name...
+          studyDesignation:
+            label: Degree Program
+            placeholder: Enter Degree Program
+      supervisor:
+        title: Supervisors
+        description: If the research team member is already registered on the platform, search and select them by name or email. If they are not registered, please enter their details manually to add them.
+
+      conflictOfInterest:
+        label: Does this member has a conflict of interest?
+        declarationOfCoi:
+          label: Describe the potential conflict of interest
+          placeholder: e.g., Researcher also consults for the funding agency. Oversight committee will review all publications.
+          helperText: Maximum word limit is 200.
+      principalInvestigator:
+        title: Principal Investigator (PI)
+        description: Enter the Principal Investigator’s details if you are not the PI; they oversee the research and ensure it meets academic and ethical standards.
+        descriptionWhenNationalPiRequired: Enter the Principal Investigator's details. If you are not, you can add a maximum of two Principal Investigators only when a Non-National Principal Investigator is included. In that case, adding one National Principal Investigator is mandatory to proceed. If there is no Non-National Principal Investigator, include only one National Principal Investigator and then move forward with your submission.
+        inputs:
+          email:
+            label: Email
+            placeholder: ...
+          firstName:
+            label: First Name
+            placeholder: Enter the first name
+          middleName:
+            label: Middle Name
+            placeholder: ...
+          lastName:
+            label: Last Name
+            placeholder: Enter the last name
+          phone:
+            label: Phone
+            placeholder: ...
+          affiliation:
+            label: Affiliation
+            placeholder: ...
+          nationality:
+            label: Nationality
+            placeholder: Nationality
+
+      publicContactPerson:
+        title: Public Contact Person
+        description: Avoid the use of personal information as these details may be publicly published and cannot be removed later.
+        inputs:
+          studyDesign:
+            placeholder: Enter different contact
+          email:
+            label: Email
+            placeholder: ...
+          firstName:
+            label: First Name
+            placeholder: Enter the first name
+          middleName:
+            label: Middle Name
+            placeholder: ...
+          lastName:
+            label: Last Name
+            placeholder: Enter the last name
+          phone:
+            label: Phone
+            placeholder: ...
+          affiliation:
+            label: Affiliation
+            placeholder: ...
+          nationality:
+            label: Nationality
+            placeholder: Nationality
+      coPi:
+        title: Co-Principal Investigators <Text>(optional)</Text>
+        description: Enter the details of any Co-Principal Investigator(s) involved in the study
+
+        inputs:
+          fullname:
+            label: Full Name
+          email:
+            label: Email
+            placeholder: ...
+          firstName:
+            label: First Name
+            placeholder: Enter the first name
+          middleName:
+            label: Middle Name
+            placeholder: ...
+          lastName:
+            label: Last Name
+            placeholder: Enter the last name
+          phone:
+            label: Phone
+            placeholder: ...
+          affiliation:
+            label: Affiliation
+            placeholder: ...
+          nationality:
+            label: Nationality
+            placeholder: Nationality
+          addBtn: Add Co-Pi
+      coInvestigator:
+        title: Co-Investigators <Text>(optional)</Text>
+        description: Enter the details of any Co-Investigator(s) involved in the study
+        inputs:
+          email:
+            label: Email
+            placeholder: ...
+          firstName:
+            label: First Name
+            placeholder: Enter the first name
+          middleName:
+            label: Middle Name
+            placeholder: ...
+          lastName:
+            label: Last Name
+            placeholder: Enter the last name
+          phone:
+            label: Phone
+            placeholder: ...
+          affiliation:
+            label: Affiliation
+            placeholder: ...
+          nationality:
+            label: Nationality
+            placeholder: Nationality
+          addBtn: Add Co-Investigators
+      scientificContactPerson:
+        title: Scientific Contact Person
+        description: Avoid the use of personal information as these details may be publicly published and cannot be removed later.
+        inputs:
+          investigator:
+            piLabel: Choose Principal Investigator
+            copiLabel: Choose Co-PI/Co-Investigator
+        switch:
+          label: I confirm that I have obtained permission from each individual listed as a public or scientific contact in this submission — including myself, if selected — and I understand that their contact information may be published in a public research registry.
+    implementationPlan:
+      title: Implementation Plan
+      desc: Tell us where and when your research will be conducted, who’s involved in implementation, and how it’s being supported. This helps us assess site readiness and assign the appropriate ethics committee.
+      projectTimeline:
+        title: Timeline
+        desc: The timeline fields can be updated after the approval of the proposal.
+        inputs:
+          anticipatedStartDate:
+            label: Date of First Enrollment
+            placeholder: ...
+            helperText: When do you expect to enroll your first participant?
+          anticipatedEndDate:
+            label: Anticipated Date of Last Enrollment
+            placeholder: ...
+            helperText: When do you expect to complete data collection?
+          recruitmentDropdown:
+            label: Recruitment Status
+            palceholder: Select recruitment status...
+            description: Select the current stage of participant enrollment in the study.
+            helperText: When do you expect to complete the study?
+          anticipatedStudyCompletionDate:
+            label: Anticipated Study Completion Date
+            placeholder: ...
+            helperText: When do you expect to complete the final report?
+          recruitmentStatusText:
+            label: If you have selected others, Please specify other recruitment status
+            placeholder: Type here...
+            helperText: The recruitment status field can be updated after the approval of the proposal.
+      countryRecruitment:
+        title: Countries of recruitment
+        desc: Indicate whether the study is conducted in multiple countries. If yes, select all countries where participants will be recruited from the dropdown list.
+        inputs:
+          isMultiCountry:
+            label: Is this a multi-country research?
+          countries:
+            label: Countries
+            placeholder: Start typing to search..
+      researchSites:
+        title: Research Sites(Geographical Area)
+        inputs:
+          nationWide:
+            label: Is study nation-wide?
+            desc: Indicate whether the research will be conducted across the entire country.
+          researchMultiPiker:
+            label: Is the research multi-site?
+          province:
+            label: Province
+            placeholder: Start typing to search...
+            desc: Select the province(s) where the study sites are located.
+          researchMultiSite:
+            label: Is the research multi-site?
+            desc: Specify if the study involves more than one research site (Research Institution/hospital).
+          institution:
+            selectInstitution:
+              label: Implementing Institution/Site
+              placeholder: Choose an institution
+              desc: If you are not able to find your institution, you can type the name and add it.
+            institutionName:
+              label: Institution Name
+              placeholder: Enter institution name
+            institutionCountry:
+              label: Country
+            numberOfBed:
+              label: Number of Beds
+              placeholder: e.g., 100
+            siteContactName:
+              label: Site Contact Name
+            siteContactEmail:
+              label: Site Contact Email
+            siteContactPhone:
+              label: Site Contact Phone
+              placeholder: Enter Site Contact Phone Number
+        btnText: Add Site
+        institutionIRCs:
+          title: Existing IRCs under this Institution
+      implementInstitution:
+        title: Lead Implementing Institute
+        inputs:
+          implementInstitution:
+            label: Implementing Institution(s)
+            helperText: List all institutions involved in implementing this study.
+            placeholder: Choose from available implementing institutions
+    ethicsAndRisk:
+      title: Ethical Consideration
+      desc: Provide information on human subject involvement, potential risks,
+        safeguards, and ethical considerations. This ensures that your study complies with national and international research ethics standards and regulatory requirements of the relevant drug regulatory authority.
+      humanStudyDetails:
+        title: Study Risk due to nature of the 'Participants'
+        inputs:
+          humanSubjects:
+            label: Does this study involve human subjects?
+            desc: Indicates whether the research directly involves human participants, either through interaction, observation, or collection of personal/medical data.
+          participantInvolved:
+            label: Participant categories involved
+            desc: Specifies the type of participants included in the study (e.g., patients with a particular condition, healthy volunteers, healthcare workers, community members).
+            placeholder: Select an option...
+            helperText: Select as many as applicable
+          vulnerablePopulation:
+            label: Does the research provide any Special Safeguards for any of the Participants categories as selected above?
+            desc: Required to assess ethical review needs.
+          vulnerableGroups:
+            label: Which of the following vulnerable groups are included in your study?
+            placeholder: Select vunerable groups..
+          vulnerableParticipant:
+            label: Describe the safeguards that are in place.
+            placeholder: type here special safeguards if any...
+            desc: Briefly describe how you will ensure ethical protections.
+            helperText: upto 50 words
+          participantReimbursed:
+            label: Are participants reimbursed?
+            placeholder: Select an option
+            desc: Indicates whether participants will receive financial or material compensation for expenses incurred while taking part in the study (e.g., travel, meals, and loss of wages).
+          compensationPlanDesc:
+            label: Describe the Compensation Plan
+            placeholder: Type here...
+          compensationPlan:
+            label: Upload Compensation Plan (travel, meals, and loss of wages).
+            buttonLabel: 'Upload Document'
+          consentDocument:
+            label: Consent Document in English Language
+          consentDocumentInLocalLanguage:
+            label: Consent Document in Local Language
+            desc: If there are consent forms in multiple local languages, Please prepare a single file containing consent documentation in all the local languages.
+          participantinducement:
+            label: Are participants inducements?
+            placeholder: Select an option
+            desc: Indicate any direct benefits or compensation offered.
+          participantincentivized:
+            label: Are participants incentivized?
+            placeholder: Select an option
+            desc: Specifies if participants will receive additional benefits, tokens, or small rewards for participating, beyond mere reimbursement.
+      studyProcedures:
+        title: Study risk due to 'Study Procedures'
+        newMedicalTreatment:
+          label: Is there use of new medical Treatment or Test?
+          desc: Indicates whether the study introduces an untested or experimental medical intervention, diagnostic test, or therapeutic approach that may have unknown risks or benefits
+        biologicalSample:
+          label: Will any biological samples be collected during the study?
+          desc: Specifies if the study will gather human biological materials (e.g., blood, urine, tissue) for testing, analysis, or storage.
+        shippedOutside:
+          label: Will biological samples be shipped outside the country?
+          desc: Identifies whether collected samples will be transported internationally for analysis, storage, or specialized testing.
+        shippedReason:
+          label: Reason for shipping the biological samples outside the country?
+          desc: Explains the scientific, logistical, or technical reasons why local facilities are insufficient and why foreign analysis is necessary.
+        useOfIonization:
+          label: Is there use of non Ionizing radiation?
+          desc: Indicates whether the study uses a radiation-emitting device or procedure (e.g., X-rays, CT scans, radiotherapy) that is not part of standard care.
+        involvementOfPain:
+          label: Is there involvement of pain or psychological distress?
+          desc: Specifies whether study procedures could cause discomfort, pain, anxiety, or emotional harm to participants.
+        sensitiveData:
+          label: Collection of sensitive/personal data
+          desc: Refers to gathering identifiable or sensitive information, such as health records, sexual history, or financial status, which may require extra confidentiality safeguards.
+        reproductiveTech:
+          label: Use of assisted reproductive technology types
+          desc: Identifies if the study involves fertility treatments such as in vitro fertilization (IVF), surrogacy, or gamete manipulation.
+        geneticresearch:
+          label: Genetic or genomic research
+          desc: Specifies if the study includes genetic testing, DNA sequencing, or genomic analysis to detect inherited conditions or predispositions.
+        stemCell:
+          label: Stem cell research
+          desc: Indicates whether the study uses human stem cells, including embryonic, adult, or induced pluripotent stem cells, for research purposes.
+        Biosafety:
+          label: Biosafety risk
+          desc: Assesses whether the study involves hazardous biological agents, pathogens, or materials that could pose risks to researchers, participants, or the environment.
+      consentAndRisk:
+        title: Risk and Benefits
+        inputs:
+          anticipatedRisk:
+            label: What is the anticipated risk involved in research ?
+            desc: Indicate the overall level of potential harm, discomfort, or inconvenience participants may face during the study (e.g., minimal, moderate, high).
+            placeholder: Select risk level
+          identifiedRisk:
+            label: Who may be affected by the identified risks?
+            desc: Specify which individuals or groups could be impacted by the study risks, such as participants, researchers, or the wider community.
+            placeholder: Select responsible person
+            helperText: Select as many as applicable
+          anticipatedBenefits:
+            label: What are the anticipated benefits of the research?
+            placeholder: Select anticipated benefits
+            helperText: Select as many as applicable
+            desc: Select the expected positive outcomes of the study, such as improved knowledge, new treatments, or public health benefits.
+          consentType:
+            title: Informed Consent
+            label: Type of consent to be obtained
+            desc: State the method of obtaining participant consent (e.g., written informed consent, verbal consent, or waiver) and ensure it aligns with ethical standards.
+            placeholder: Select type(s) of consent
+            helperText: Select as many as applicable
+          notApplicable:
+            label: Reason of having Consent Not Applicable
+          waiver:
+            label: Reason for Waiver of Consent
+          consentObtainer:
+            label: Who will obtain participant consent?
+            placeholder: Select responsible person
+          otherConsentObtainer:
+            label: other consent obtainer
+          consentObtainerSpecify:
+            label: If you have selected others, Please specify who will obtain the consent.
+            placeholder: Type here...
+          participantCategoriesOther:
+            label: If you have selected others, Please specify the participant categories involved
+          consentLanguage:
+            label: Languages of Consent Form / Participant Information Sheet
+            placeholder: Select languages
+            desc: List the languages in which the consent form and participant information sheet will be provided. Please ensure that the consent form in the local languages  (Language of the research participants) are also included.
+          otherConsentLanguage:
+            label: other language
+          additionalLanguage:
+            label: If you have selected others, Please specify other language
+            placeholder: type here...
+      paymnentConsemption:
+        title: Payment & Compensation to Research Participant
+        inputs:
+          costBearer:
+            label: Who will bear the costs for participation?
+            desc: Indicate whether the sponsor, investigator, or another party will cover the costs incurred by participants during the study and/or any study procedures performed on the participants.
+            placeholder: Select party
+          costBearerSpecify:
+            label: If you have selected others, Please specify who will bear the costs for participation
+            placeholder: e.g. Institution name or department
+          freeTreatment:
+            label: Free Treatment for Research-related Injuries
+            desc: State if participants will receive free medical treatment for any injuries directly caused by the research.
+          saeCompensationSerious:
+            label: Compensation for Serious Adverse Events (SAEs)
+            placeholder: Select
+            desc: Explain whether compensation will be provided for any serious adverse events and the process for determining this.
+          saeCompensationNormal:
+            label: Compensation for Normal Adverse Events (AEs)
+            desc: Mention if and how participants will be compensated for expected, non-serious adverse events.
+            placeholder: Select
+          medicalTreatment:
+            label: Medical Treatment Until Causality is Established
+            desc: Indicate whether treatment will be provided at no cost until it is determined whether the injury or illness is related to the research.
+          ancillaryCare:
+            label: Ancillary Care for Unrelated Illness
+            desc: State whether the study will provide care for unrelated health conditions discovered during participation.
+          aefi:
+            label: Compensation for AEFI
+            desc: Specify if participants will be compensated for Adverse Events Following Immunization (if applicable).
+      conflictOfInterest:
+        inputs:
+          conflictInterest:
+            label: Do any research team members have a conflict of interest?
+            placeholder: Select risk level
+          conflictOfInterest:
+            label: Describe the potential conflict of interest
+            placeholder: e.g., Researcher also consults for the funding agency. Oversight committee will review all publications.
+            helperText: Maximum word limit is 200.
+      confidentialData:
+        label: Confidentiality and Data Protection Measures
+        placeholder: type here...
+        desc: Explain how data will be collected, who can access it, how it will be stored, and measures to ensure confidentiality before, during, and after the trial.
+      communicationChange:
+        label: Plan for the Communication of Protocol Amendment
+        placeholder: type here...
+        desc: Describe the process for notifying investigators, ethics committees, sponsors, and other relevant parties of any protocol amendments post approval.
+    methodology:
+      title: Methodology
+      desc: Describe your study design so that reviewers can assess its scientific rigor and ethical implications. Fields will adjust based on your study type.
+      inputs:
+        studyConducted:
+          viewLabel: Design
+          label: What type of study are you conducting?
+      studyDesign:
+        title: Study Design
+        viewLabel: Design
+        inputs:
+          studyTypedesc:
+            label: If you have selected others, Please Specify study design.
+          typeOfStudy:
+            viewLabel: Study Type
+            desc: Select the study design that best describes your research. Options depend on the study type (Interventional or Observational), and if “Other” is chosen, provide a brief description of the design used.
+            label: Choose the design that best describes your study type
+            placeholder: ...
+          ClinicalTrial:
+            label: Does this study involve drug, vaccine, clinical procedure or diagnostic device trials?
+            desc: Indicate whether the study involves drug or vaccine trials. Selecting “Yes” classifies it as a clinical trial and will be forwarded to the DDA.
+            fileLabel: Upload the acceptance letter from DDA.
+            fileDesc: Upload a scanned or digital copy of your acceptance letter.
+          studyDesignExplain:
+            desc: Provide a brief description of your study design, including key methods, groups, and procedures used.
+            viewLabel: Description of Study Design
+            label: Explain your Study Design
+            placeholder: type here...
+            helperText: Must have between 50 to 200 words
+          blindlingMarket:
+            label: Masking/Blinding
+            desc: Select the level of masking or blinding used in the study to prevent bias and ensure objective assessment of outcomes.
+            placeholder: ...
+            helperText: Is masking/blinding being used? If yes, who is masked?
+          trialPhase:
+            desc: Select the trial phase if your study is interventional.
+            label: Trial Phase
+            placeholder: ...
+            helperText: Select the appropriate clinical trial phase.
+          studyPurpose:
+            desc: The primary purpose can be treatment, prevention, diagnostic, screening, supportive care, health services research, basic science
+            label: What is the primary purpose of the study?
+            helperText: Select as many as applicable
+            placeholder: ...
+          specifyStudyPurpose:
+            viewLabel: Purpose of Study
+            label: If you have selected other, Please specify the purpose of the study.
+            placeholder: ...
+      randomizationDetails:
+        title: Randomization Details
+        desc: Select the method used to avoid selection bias(e.g., sealed envelopes, computer-generated codes).
+        inputs:
+          sequenceConcealment:
+            viewLabel: Allocation Concealment
+            label: How is the randomization sequence concealed?
+            placeholder: Select concealment method
+          sequenceConcealed:
+            desc: Provide details of how participants are randomly assigned, by selecting the method used to conceal allocation
+            label: Please specify the randomization sequence concealed
+            placeholder: ...
+          sequenceGeneration:
+            desc: Select the method used to generate the randomization sequence
+            viewLabel: Sequence Generator
+            label: How is the random sequence generated?
+            placeholder: Select generation method
+          sequenceGenerated:
+            label: Please specify how is the random sequence generated
+            placeholder: ...
+      exclude:
+        inputs:
+          exclusionCriteria:
+            label: Exclusion Criteria
+            placeholder: Type here...
+            helperText: Must have between 10 to 100 words
+          minimumAge:
+            label: Minimum participant age (in years)
+            placeholder: '0'
+          maximumAge:
+            label: Maximum participant age (in years)
+            placeholder: ...
+          sex:
+            label: Sex of Participants
+
+      inclusionExclusion:
+        title: Inclusion/Exclusion Criteria
+        inputs:
+          inclusionCriteria:
+            desc: Specify the characteristics required for participants to join the study, including age, sex, clinical diagnosis, and co-morbid conditions. This information defines who is eligible to participate in the study.
+            title: Inclusion Criteria
+            viewLabel: Inclusion
+            label: Who else will be included in the study?
+            placeholder: Type here...
+            helperText: Must have between 10 to 100 words
+          exclusionCriteria:
+            desc: Provide the characteristics or conditions that disqualify participants from the study.
+            title: Exclusion Criteria
+            viewLabel: Exclusion
+            label: Who will be excluded from the study?
+            placeholder: Type here...
+            helperText: Must have between 10 to 100 words
+          minimumParticipantAge:
+            label: Minimum participant age (in years)
+            placeholder: '0'
+          maximumParticipantAge:
+            label: Maximum participant age (in years)
+            placeholder: ...
+          sexOfParticipants:
+            label: Sex of Participants
+            viewLabel: Sex
+      sampleSize:
+        title: Sample Size
+        desc: Enter the number of participants planned for the study. Specify the sample size for Nepal. If your research involves multiple countries, also provide the total global sample size. If the study will be one only in Nepal, enter the same sample size as for Nepal in the global sample size also.
+        inputs:
+          description:
+            label: Description of sample size and sampling technique
+            desc: Provide the details of the planned number of participants for the study and explain how the sample size was determined, including the sampling unit, technique, key assumptions, and final calculation.
+          nepalSampleSize:
+            label: Nepal Sample Size
+            placeholder: ...
+          globalSampleSize:
+            label: Global Sample Size (if multi-country)
+            placeholder: ...
+      invertionDetails:
+        title: Interventions
+        inputs:
+          invertionName:
+            label: Name of Intervention
+            desc: Enter the name of the intervention being studied. For drugs, use the generic or INN name.
+            viewLabel: Interventional Name
+            placeholder: e.g., Low-dose aspirin
+          invertionDesc:
+            label: Intervention Description
+            placeholder: Include dosage, delivery method, frequency, duration...
+            desc: Provide a detailed description of the intervention, including dose, frequency, duration, and mode of administration. For multiple treatments, list them separated by commas.
+          controlArmDesc:
+            label: Control Arm Description
+            desc: If the study is a controlled trial, describe the control intervention (e.g., placebo, no treatment, or active control) and include relevant details such as dose, duration, and mode of administration.
+            placeholder: e.g., "Placebo", "No treatment", or active comparator...
+            helperText: Control interventions are those your study intervention will be compared against (e.g., placebo, active drug, or standard care)"
+      primaryOutcome:
+        title: Primary Outcome
+        inputs:
+          name:
+            desc: Enter the full name of the primary outcome being measured.
+            label: Name
+            placeholder: ...
+            helperText: Avoid abbreviations. Be specific about what is measured and how.
+          metric:
+            label: Metric/method of measurement
+            viewLabel: Metric/Method
+            placeholder: ...
+            desc: Describe how the primary outcome will be measured, including specific methods or metrics used.
+          timePoint:
+            label: Timepoint
+            desc: primaryOutcomeSpecify the timing of measurment of outcome. In case of observational study --it can be "at the time of survey" " two years prior to survey" etc. In case of interventional study, it may be weeks/months after intervention or baseline (e.g. 12 weeks post-treatment).
+            placeholder: ...
+      secondaryOutcome:
+        title: Secondary Outcomes <Text>(optional)</Text>
+        desc: You can add up to 5 secondary outcomes
+        inputs:
+          secondaryOutcomeName:
+            label: Name
+            desc: Enter the full name of the secondary outcome being measured.
+            placeholder: ...
+            helperText: Avoid abbreviations. Be specific about what is measured and how.
+          secondaryOucomeMetric:
+            label: Metric/method of measurement
+            viewLabel: Metric/Method
+            desc: Describe how the secondary outcome will be measured, including specific methods or metrics used.
+            placeholder: ...
+          secondaryOutcomeTimepoint:
+            label: Timepoint
+            desc: Specify the timing of measurment of outcome. In case of observational study --it can be "at the time of survey" " two years prior to survey" etc. In case of interventional study, it may be weeks/months after intervention or baseline (e.g. 12 weeks post-treatment).
+            placeholder: ...
+        btnText: Add secondary outcome
+      dataDescription:
+        dataCollection:
+          label: Data Collection
+          helperText: Must have between 10 to 100 words
+          placeholder: type here...
+          desc: Upload Questionnaire document how study data will be gathered, including methods, tools, and sources, including any plans for pretesting, describe the validity or reliability of the tools used.
+        addQuestionnaire:
+          label: Questionnaire document
+          title: Add Questionnaire
+          desc: Upload Questionnaire(s) document how study data will be gathered, including methods, tools, and sources, including any plans for pretesting, and describe the validity or reliability of the tools used." If you have multiple data collection tools, please make a single PDF. file and then upload.
+        dataAnalysis:
+          label: Data Analysis
+          helperText: Must have between 10 to 100 words
+          desc: Explain the planned approach for analyzing the collected data, including statistical methods or qualitative techniques.
+        dataManagement:
+          label: Data Management
+          helperText: Must have between 10 to 100 words
+          desc: Describe plans for data entry, coding, security, and storage, including processes to ensure data quality (e.g., double entry, range checks). Include references to detailed data management procedures if not in the protocol.
+        dataMonitoring:
+          title: Data Monitoring
+          label: Does your study require a special data monitoring committee or board?
+          description:
+            label: Data monitoring Plan
+            desc: Provide a brief description of how data monitoring will be conducted, including frequency of reviews and responsibilities of the monitoring body.
+            placeholder: type here...
+        limitation:
+          label: Limitations or Biases in the study
+          helperText: 'Must have between 10 to 100 words'
+          placeholder: type here...
+          desc: Describe any potential limitations or sources of bias in the study that could affect the validity, reliability, or generalizability of the results.
+        monitoringFile:
+          label: DSMB Charter/Protocol
+    sponsorAndBudget:
+      title: Sponsorship & Budget
+      desc: Provide details about the individuals or organizations funding the research and the total estimated budget. This information supports transparency, accountability, and helps determine review requirements.
+      inputs:
+        selfSponsored:
+          label: Is the protocol self-funded?
+          desc: Select "Yes" if the research is financially supported by the research team only, without any external funding source. Select "No" if the study is funded by an external (Foreign or domestic) sponsor, organization, or donor.
+        fundingSource:
+          label: Enter the source of funding
+          placeholder: e.g. institution name, personal funds
+        currency:
+          label: Estimated Budget
+          placeholder: e.g., 500,000
+        localCurrency:
+          label: Budget Local Currency
+          placeholder: e.g., 500,000
+      sponsorShip:
+        title: Sponsorship
+        subTitle: Primary Sponsor
+        desc: This is the organization or individual providing the largest portion of funding for the study.
+        inputs:
+          studyDesign:
+            label: Sponsor
+            placeholder: Add New
+          sponsorName:
+            label: Sponsor name
+            placeholder: Sponsor Name
+            desc: Can be an individual, organization, group, or legal entity.
+          phone:
+            label: Phone Number
+            placeholder: 123456
+          email:
+            label: Email
+            placeholder: eg. email@example.org
+          currency:
+            label: Estimated Budget
+            placeholder: e.g., 500,000
+          localCurrency:
+            label: Budget Local Currency
+            placeholder: e.g., 500,000
+      secondarySponsor:
+        title: Secondary Sponsor(s) <Text>(optional)</Text>
+        inputs:
+          isSecondarySponsor:
+            label: Include Secondary Sponsor(s)
+          secondarySponsor:
+            label: Sponsor
+            placeholder: Add New
+          secondarySponsorName:
+            label: Sponsor name
+            placeholder: Sponsor Name
+            desc: Can be an individual, organization, group, or legal entity.
+          secondaryPhone:
+            label: Phone Number
+            placeholder: 123456
+          secondaryEmail:
+            label: Email
+            placeholder: eg. email@example.org
+          secondaryCurrency:
+            label: Estimated Budget
+            placeholder: e.g., 500,000
+          secondaryLocalCurrency:
+            label: Budget Local Currency
+            placeholder: e.g., 500,000
+        btnText: Add Sponsor
+
+      budgetBreakDown:
+        label: Total Budget Breakdown
+
+        desc: Provide a detailed breakdown of the total project budget under the following categories; Human Resource Cost, Field Cost, Laboratory Cost, Data Management Cost, Dissemination Cost, Logistic Cost, Monitoring and Evaluation Cost, Report Writing, and Miscellaneous Cost.
+
+        placeholder: Type your reasoning here...
+
+      totalBudget: Total Research Budget
+    protocolRoutingSummary:
+      title: Protocol Routing Summary
+      topic: Protocol Routing
+      assigned:
+        label: Assigned IRC
+      siteIrc:
+        title: Shared with the following site IRCs
+      routing:
+        title: Routing Reason
+        label: Routing Reason
+      desc: Based on your responses, your protocol will be routed according to the national ethical guidelines of (Platform Country). Below is the Ethics Committee to which your submission will be assigned for review and approval.
+      hoverCardContent: Please confirm that the information you have provided is correct.
+      inputs:
+        assignedIrc:
+          label: Assigned IRC for Review & Approval
+          placeholder: Select an option
+          helperText: Based on interventional study / multi-site study / international collaboration / budget threshold.
+        submissionNote:
+          label: Submission Note (Optional)
+          placeholder: Add notes about your submission
+        ethicsReview:
+          label: I confirm that all information provided is accurate and complete to the best of my knowledge, and complies with national ethical guidelines. I agree to submit the final report within one year after the end date of the protocol, provide annual progress reports as required, and submit any proposal amendments for review before implementation.
+          desc: This declaration is required in order to submit your protocol for ethics review.
+      sharedIRCs:
+        title: IRCS with access to this proposal information
+        desc: This protocol will be visible to the IRCs of all participating institutions listed below, as required for multi-site studies.
+
+      alertText:
+        title: Routing Reason
+        desc: Interventional study → Routed to NHRC ERB
+    reviewApproval:
+      title: Review & Approval
+    supportingDocument:
+      title: Supporting Documents
+      desc: Upload your supporting documents. Based on your study details, we'll route your proposal to the appropriate ethics committee for review.
+      inputs:
+        mainProtocol:
+          label: Upload Main Protocol
+          desc: Upload the full study protocol. We'll rename it to keep your files organized.
+          btnContent: Upload ID
+        extraDocuments:
+          title: Add any Extra Documents
+          titleLabel: Document Title
+          titlePlaceholder: Enter Document Title
+          docLabel: Upload Document
+          uploadedOn: 'Uploaded on {{date}}'
+        descriptionPlaceholder: Type your reasoning here...
+      requiredSupplmentary:
+        title: Required Supplementary Documents
+        inputs:
+          coverLetter:
+            label: Dated Cover Letter (signed by PI)
+          consentForm:
+            label: Informed Consent Documents (English)
+          compensationPlan:
+            label: Compensation Plan (e.g., transport, food, insurance)
+          institutionAcceptance:
+            label: Institutional Acceptance Letters
+          sponsorGrant:
+            label: Sponsor Grant Agreements
+          irbApproval:
+            label: External IRB Approval
+          coiDeclaration:
+            label: Conflict of Interest Declaration
+          ethicalCompliance:
+            label: Signed Ethics Compliance Statement
+          paymentSlip:
+            label: Payment Proof
+            desc: Upload a scanned or digital copy of your payment voucher.
+            btnContent: Upload Payment Proof
+      protocolChecklist:
+        title: Protocol Content Checklist
+        desc: Does your main research protocol include the following? If not, please explain.
+        inputs:
+          informationSheet:
+            label: Information Sheet
+          consentFormCheck:
+            label: Consent Form
+          donorAgreement:
+            label: Donor agreement letter
+          questionnareInstument:
+            label: Questionnaire/Study Instruments
+          detailedBudget:
+            label: Detailed Budget
+          declarationConflict:
+            label: Declaration of Conflict of Interest
+    payment:
+      inputs:
+        paymentMethod:
+          label: Payment Method
+          placeholder: Select payment method
+        depositedBy:
+          label: Deposited By
+          placeholder: Enter depositor name
+        paidAmount:
+          label: Deposited/Paid Amount
+          placeholder: Enter deposited/paid amount
+        paymentProof:
+          label: Payment Proof
+          desc: Upload a scanned or digital copy of your payment voucher.
+          uploadButtonLabel: Upload Payment Proof
+          uploadPlaceholder: PNG, JPG, PDF, DOC
+        transactionDate:
+          label: Transaction Date
+          placeholder: Select Transaction Date
+        paymentRemarks:
+          label: Payment remarks
+          placeholder: Type your remarks here...
+
+protocolFields:
+  researchDomain:
+    id: research-domain
+    title: Research Domain
+    addBtn: Add Research Domain
+    placeholder: search for Research Domain
+    desc: Specify the language of the consent form
+    editDesc: Add a new research domain option
+    subDesc: Users will be able to categorize research into this domain for better organization and tracking.
+    deleteTitle: Remove Research Domain?
+    deleteDesc: This field will no longer appear in the protocol submission form. Existing protocol data will remain stored.
+    successText: Research Domain is successfully deleted!
+    errorText: Error deleting the Research Domain!
+  procedureStudies:
+    label: Procedure Studies
+  researchArea:
+    id: research-area
+    title: Research Area
+    addBtn: Add Research Area
+    placeholder: search for Research Area
+    desc: Specify the language of the consent form
+    editDesc: Add a new research area option
+    subDesc: This field allows users to specify the particular area of research within a domain.
+    deleteTitle: Remove Research Area?
+    deleteDesc: This research area will no longer be selectable for new users. Existing users who have selected this area will not be affected.
+    successText: Research Area is successfully deleted!
+    errorText: Error deleting the Research Area!
+  roleInResearch:
+    id: role-in-research
+    title: Role in Research
+    addBtn: Add Role in Research
+    placeholder: search for Role in Research
+    desc: Specify the language of the consent form
+    editDesc: Add a new role for research participants
+    subDesc: This allows specifying the different roles that participants or researchers may have in the research study.
+    deleteTitle: Remove Role in Research?
+    deleteDesc: This role will no longer be selectable for new users. Existing users who have selected this role will not be affected.
+    successText: Role in Research is successfully deleted!
+    errorText: Error deleting the Role in Research!
+  participantCategories:
+    id: participant-categories
+    title: Participant Categories
+    addBtn: Add Participant Category
+    placeholder: search for Participant Category
+    desc: Specify the language of the consent form
+    editDesc: Add a new category for research participants
+    subDesc: Defines the categories in which participants can be grouped based on their characteristics or involvement in the research.
+    deleteTitle: Remove Participant Category?
+    deleteDesc: This category will no longer be selectable for new users. Existing users who have selected this category will not be affected.
+    successText: Participant Categories is successfully deleted!
+    errorText: Error deleting the Participant Categories!
+  vulnerablePopulationFlags:
+    id: vulnerable-population-flags
+    title: Vulnerable Population Flags
+    addBtn: Add Vulnerable Population Flag
+    placeholder: search for Vulnerable Population Flag
+    desc: Specify the language of the consent form
+    editDesc: Add a flag for vulnerable populations
+    subDesc: This feature helps identify and track vulnerable populations that may require special attention in the research.
+    deleteTitle: Remove Vulnerable Population Flag?
+    deleteDesc: This flag will no longer be selectable for new users. Existing users who have selected this flag will not be affected.
+    successText: Vulnerable Population Flags is successfully deleted!
+    errorText: Error deleting the Vulnerable Population Flags!
+  riskLevelForParticipants:
+    id: risk-level-for-participants
+    title: Risk Level for Participants
+    addBtn: Add Risk Level for Participant
+    placeholder: search for Risk Level for Participant
+    desc: Specify the language of the consent form
+    editDesc: Add a new risk level for participants
+    subDesc: Indicates the level of risk involved for participants in the research study, helping to assess potential ethical concerns.
+    deleteTitle: Remove Risk Level for Participant?
+    deleteDesc: This risk level will no longer be selectable for new users. Existing users who have selected this level will not be affected.
+    successText: Risk Level for Participants is successfully deleted!
+    errorText: Error deleting the Risk Level for Participants!
+  riskApplies:
+    id: risk-applies
+    title: Risk Applies
+    addBtn: Add Risk Applies
+    placeholder: search for Risk Applies
+    desc: Specify the language of the consent form
+    editDesc: Add a new risk applies for participants
+    subDesc: Helps define the areas or aspects of the study where risk is involved, allowing researchers to mitigate potential issues.
+    deleteTitle: Remove Risk Applies?
+    deleteDesc: This risk option will no longer be selectable for new users. Existing users who have selected this option will not be affected.
+    successText: Risk Applies is successfully deleted!
+    addSuccess: Risk Applies is successfully added!
+    errorText: Error deleting the Risk Applies!
+  informedConsent:
+    id: informed-consent
+    title: Informed Consent
+    addBtn: Add Informed Consent
+    placeholder: search for Informed Consent
+    desc: Add additional fields to collect specific  information.
+    editDesc: Add a new informed consent option
+    subDesc: This allows participants to give informed consent to participate in the study, ensuring they are aware of all risks and conditions.
+    deleteTitle: Remove Informed Consent?
+    deleteDesc: This consent option will no longer be selectable for new users. Existing users who have selected this option will not be affected.
+    successText: Informed Consent is successfully deleted!
+    errorText: Error deleting the Informed Consent!
+  whoWillObtainConsent:
+    id: who-will-obtain-consent
+    title: Who will obtain Consent
+    desc: Add additional fields to collect specific  information.
+    addBtn: Add Consent Obtainer
+    placeholder: search for Consent Obtainer
+    editDesc: Define who will be responsible for obtaining consent from participants
+    subDesc: This field specifies who will approach participants and collect their consent, ensuring that all necessary parties are informed.
+    deleteTitle: Remove Consent Obtainer?
+    deleteDesc: This role will no longer be selectable for new users. Existing users who have selected this role will not be affected.
+    successText: Who will obtain Consent is successfully deleted!
+    errorText: Error deleting the Who will obtain Consent!
+  languageOfTheConsentForm:
+    id: language-of-the-consent-form
+    title: Language of the Consent Form
+    desc: Add additional fields to collect specific  information.
+    addBtn: Add Consent Form Language
+    placeholder: search for Consent Form Language
+    editDesc: Specify the language of the consent form
+    subDesc: This allows researchers to select or add the language in which the consent form will be provided to participants.
+    deleteTitle: Remove Consent Form Language?
+    deleteDesc: This language option will no longer be selectable for new users. Existing users who have selected this language will not be affected.
+    successText: Language of the Consent Form is successfully deleted!
+    errorText: Error deleting the Language of the Consent Form!
+  exemptReview:
+    id: exempt-review-reason
+    title: Exempt Review Reason
+    addBtn: Add Reason
+    placeholder: search for justification of exempt from review...
+    desc: Configure protocol submission and approval rules to determine key submission and approval conditions.
+    editDesc: Define a Type of Research Conducted.
+    subDesc: Users will be able to select this Institution Type Configuration in the registration form.
+    deleteTitle: Remove Justification for Exempt from Review?
+    deleteDesc: This will no longer appear in the dropdown for new users. Existing users will retain their selected Type of Research Conducted.
+    successText: Exempt Review Reason Form is successfully deleted!
+    errorText: Error deleting the Exempt Review Reason!
+  expeditedReview:
+    id: exempt-review-reason
+    title: Expedited Review Reason
+    addBtn: Add Reason
+    placeholder: search for justification of expedited review...
+    desc: Configure protocol submission and approval rules to determine key submission and approval conditions.
+    editDesc: Define a Type of Research Conducted.
+    subDesc: Users will be able to select this Institution Type Configuration in the registration form.
+    deleteTitle: Remove Expedited Review Reason from Review?
+    deleteDesc: This will no longer appear in the dropdown for new users. Existing users will retain their selected Type of Research Conducted.
+    successText: Expedited Review  Form is successfully deleted!
+    errorText: Error deleting the Remove Expedited Review!
+  fullBoardReview:
+    id: full_board_review_reaso
+    title: Full Board Review Reason
+    addBtn: Add Reason
+    placeholder: search for justification of Full Board Review...
+    desc: Configure protocol submission and approval rules to determine key submission and approval conditions.
+    editDesc: Define a Type of Research Conducted.
+    subDesc: Users will be able to select this Institution Type Configuration in the registration form.
+    deleteTitle: Remove Full Board Review Reason from Review?
+    deleteDesc: This will no longer appear in the dropdown for new users. Existing users will retain their selected Type of Research Conducted.
+    successText: Remove Expedited Review  Form is successfully deleted!
+    errorText: Error deleting the Remove Full Board Review!
+  studyTypeInterventional:
+    id: study_type_interventional
+    title: Study Type Interventional
+    desc: Add additional fields to collect specific  information.
+    addBtn: Add Study Type Interventional
+    placeholder: search for study type interventional
+    editDesc: Specify the study type interventional form
+    subDesc: This allows researchers to select or add the study type interventional in which the consent form will be provided to participants.
+    deleteTitle: Remove Study Type Interventional?
+    deleteDesc: This  option will no longer be selectable for new users. Existing users who have selected this option will not be affected.
+    successText: Study type interventional  is successfully deleted!
+    errorText: Error deleting the study type interventional!
+  studyTypeObservational:
+    id: study_type_observational
+    title: Study Type Observational
+    desc: Add additional fields to collect specific  information.
+    addBtn: Add Study Type Observational
+    placeholder: search for study type observational
+    editDesc: Specify the study type observational form
+    subDesc: This allows researchers to select or add the study type observational in which the consent form will be provided to participants.
+    deleteTitle: Remove Study Type Interventional?
+    deleteDesc: This  option will no longer be selectable for new users. Existing users who have selected this option will not be affected.
+    successText: Study type observational  is successfully deleted!
+    errorText: Error deleting the study type observational!
+  btns:
+    add: Add
+    edit: Edit
+  desc: Add additional fields to collect specific  information.
+  deleteDesc: This field will no longer appear in the protocol submission form. Existing protocol data will remain stored.
+  deactivateDesc: This field will no longer be shown during protocol submission. Existing user data will remain stored in the system.
+  editBtn: Edit Field
+  deactivateBtn: Deactivate
+  activateBtn: Activate
+  deleteBtn: Remove Field
+  addBtn: Add Field
+  saveBtn: Save
+  cancelBtn: Cancel
+  subDesc: You can reactivate it anytime
+  addSuccess: New Record successfully added!
+
+protocolSettingFields:
+  generalSettings:
+    title: Protocol Approval
+    desc: Configure protocol submission and approval rules to determine key submission and approval conditions.
+  supportingDocuments:
+    id: supporting-documents
+    pageTitle: Configure Supplementary Document Fields for Protocol Submission
+    pageDesc: Define the fields required for submitting supplementary documents as part of the research protocol. You can specify whether each field is mandatory or optional. These configured fields will appear in the protocol submission form
+    title: Supporting Documents
+    addBtn: Add supporting documents
+    placeholder: search for supporting documents
+    desc: Add a new supporting documents option
+    subDesc: Users will be able to categorize supporting documents into this domain for better organization and tracking.
+    deleteTitle: Remove Supporting Documents?
+    deleteDesc: This field will no longer appear in the protocol submission form. Existing protocol data will remain stored.
+    successText: Supporting Documents is successfully deleted!
+    errorText: Error deleting the Supporting Documents!
+  submissionChecklist:
+    id: submission-checklist
+    pageTitle: Configure Submission Checklist for Research Protocols
+    pageDesc: Define the checklist items required to ensure research protocol completeness before submission. Each item can be marked as mandatory or optional. These checklist items will guide submitter in fulfilling all necessary requirements
+    title: Submission Checklist
+    addBtn: Add submission checklist
+    placeholder: Search for submission checklist
+    desc: Add a new submission checklist option
+    subDesc: Users will be able to categorize submission checklist into this domain for better organization and tracking.
+    deleteTitle: Remove Submission checklist?
+    deleteDesc: This field will no longer appear in the protocol submission form. Existing protocol data will remain stored.
+    successText: Submission checklist is successfully deleted!
+    errorText: Error deleting the Submission checklist!
+  editSuccess: Field is successfully updated!
+  reviewDays:
+    label: Protocol Review Deadline
+    helperText: Please enter the default deadline in days. It will be used when Member Secretary assign the reviewer input box which can only accept integer
+    placeholder: Please enter no of days
+
+# Protocol Review
+protocolReview:
+  screeningActions:
+    buttonLabel: Complete Screening
+    modalTitle: Complete this protocol screening?
+    modalDesc:
+      You are about to mark this protocol’s Screening Stage as complete.
+      Once confirmed, the protocol will move forward to the Review &
+      Approval Stage.
+    submitLabel: Confirm
+    cancelLabel: Cancel
+    successTitle: Screening completed
+    successMessage: The screening was completed successfully. The protocol has moved to Review & Approval.
+
+  sidebar:
+    routingSummary:
+      assignedLabel: Assigned IRC
+      noAssignedLabel: Not Assigned
+      reasonLabel: Routing Reason
+  topbar:
+    protocolTitle: Protocol ID
+    ircLabel: NHRC
+    submissionDate: Submission Date
+    submissionBy: Submission By
+    ircName: Assigned IRC Name
+    scientificTitle: Scientific title
+    payment: Payment
+    stages:
+      initialSubmission: Review Stage
+      pendingResubmission: Revision Stage
+      revisedResubmission: Review Stage
+      underChairmanReview: Decision Stage
+
+    actions:
+      withdraw:
+        title: Withdraw this protocol
+        desc: Are you sure you want to withdraw this protocol? This action is irreversible. Once withdrawn, this protocol will not be available for further review.
+        label: Withdraw this protocol
+
+      suspend:
+        title: Suspend this protocol
+        desc: Are you sure you want to suspend this protocol? Temporarily pause the protocol until further notice.
+        label: Suspend this protocol
+
+      terminate:
+        title: Terminate this protocol
+        desc: Are you sure you want to terminate this protocol? Completely terminate this protocol and related records.
+        label: Terminate this protocol
+  tabs:
+    summary:
+      title: Summary
+
+      systemValidation:
+        title: System Flagged Issues
+        desc: Please check your system validation result and correct the issues.
+        badgeLabel: System-Flagged
+        hoverText: This issue was automatically identified as part of
+          compliance checks.
+
+      timeline:
+        systemValidationTitle: System
+        systemValidationSubtitle: Pending System Validation issues
+        systemValidationText: Please check your system validation result and correct the issues.
+        systemValidationButtonLabel: View Pending Issues
+
+      protocolReRouting:
+        cardTitle: Protocol Re-Routing
+        cardDesc: Reroute this protocol if it has been incorrectly assigned to your IRC. Select the appropriate IRC and provide the reason for reassignment.
+        reasonLabel: Routing Reason
+        confirmLabel: Confirm Re-Routing
+        modalTitle: Confirm Protocol Re-Routing
+        modalDesc: You are about to reroute this protocol to another IRC for review. Select the appropriate IRC from the list of IRCs associated with the research implementing institution(s) or the Principal Investigator's affiliated institution, and provide the reason for rerouting.
+        modalNote: Once the protocol is rerouted, it will no longer be accessible to your IRC and will be transferred to the selected IRC for further processing. This action will be recorded in the activity timeline and audit log.
+        modalIrcLabel: Select Re-routing IRC
+        modalReasonLabel: Reason for Re-Routing
+        modalReasonPlaceholder: Enter the reason for re-routing...
+        submitLabel: Confirm
+        cancelLabel: Cancel
+        successMessage: Protocol has been Successfully rerouted to other IRC.
+
+      conflictOfInterest:
+        conflictedTitle: You have a conflict of interest on this protocol
+        conflictedDesc: You are the submitter or a member of the research team. Declare your conflict of interest and hand this protocol to an acting secretary from your IRC.
+        leadTitle: Conflict of interest
+        leadDesc: If you have a conflict of interest on this protocol, declare it and hand the protocol to an acting secretary from your IRC.
+        declareLabel: Declare Conflict of Interest
+        noEligibleTitle: All eligible members have a conflict of interest
+        noEligibleDesc: No member of this IRC can act as the secretary for this protocol, and it can no longer be routed to the national ERB.
+        actingTitle: Acting secretary (conflict of interest)
+        actingDesc: '{{ declaredBy }} declared a conflict of interest on {{ date }}. {{ acting }} is the acting secretary for this protocol.'
+        reasonLabel: Reason
+        chairmanTitle: The chairman has a conflict of interest
+        chairmanDesc: This protocol cannot be forwarded to the chairman. The secretary records the final decision.
+        modalTitle: Declare Conflict of Interest
+        modalDesc: Describe your conflict of interest and choose the IRC member who will act as the secretary for this protocol. The acting secretary takes all secretary actions on this protocol, and the choice cannot be changed later.
+        modalReasonLabel: Conflict of interest
+        modalReasonPlaceholder: Describe your conflict of interest...
+        modalMemberLabel: Acting secretary
+        modalMemberPlaceholder: Select an IRC member...
+        modalErbNote: 'No member of this IRC can act as the secretary for this protocol. It will be routed to {{ erb }}.'
+        modalNoEligible: No member of this IRC can act as the secretary for this protocol.
+        modalNote: The declaration and its reason are recorded in the internal timeline. The acting secretary, the IRC admins and the chairman are notified.
+        reasonRequired: Describe your conflict of interest
+        memberRequired: Select the acting secretary
+        submitLabel: Confirm
+        routeLabel: Route to National ERB
+        cancelLabel: Cancel
+        successMessage: The protocol has been handed to the acting secretary.
+        routedMessage: The protocol has been routed to the national ERB.
+        coiTag: COI
+        actingLeftTitle: The acting secretary is no longer an active member of the IRC
+        actingLeftDesc: A secretary of the IRC without a conflict of interest takes the protocol over and continues as its secretary.
+        takeOverLabel: Take Over
+        takeOverSuccess: You are now the secretary of this protocol.
+
+    aboutResearch:
+      title: About Research
+      secondaryIdentifying:
+        title: Secondary Identifying Numbers
+    protocolRoutingSummary:
+      title: Protocol Routing Summary
+    researchTeam:
+      title: Research Team & Contact Info
+      researcherRole: Role of Submitter in the Purposed Research
+      studentResearch:
+        viewLabel: Student Research
+      superVisor: Supervisors
+      copi: Co-Pi
+      principalInvestigator: Principal Investigator (PI)
+      coInvestigator: Co-Investigators
+      publicContactPerson: Public Contact Person
+      scientificContactPerson: Scientific Contact Person
+      disclaimerText: The submitter has confirmed that they have obtained permission from each individual listed as a public or scientific contact in this submission — including themselves, if selected — and they understand that their contact information may be published in a public research registry.
+      memberDetail:
+        fullname: Full Name
+        email: Email
+        phone: Phone
+        nationality: Nationality
+        cv: CV of supervisor
+        ethics: Ethics Training
+        training_certificates: Training & Certificates
+        affiliation: Institute Affiliation
+        institution: Institution
+        currentStatus: Current Status
+        designation: Designation
+        degreeProgram: Degree Program
+        department: Department
+
+    methodology:
+      title: Methodology
+      studyType:
+        label: Study Type
+      studyDesign:
+        title: Study Design
+      designLabel:
+        label: Design
+        descLable: Description of Study Design
+      maskingBlinding:
+        label: Masking/Blinding
+      clinicalTrial:
+        label: Clinical Trial
+      document:
+        label: Acceptance Letter from DDA
+      trialPhase:
+        label: Trial Phase
+      purposeOfStudy:
+        label: Purpose of Study
+      inclusion:
+        label: Inclusion
+      inclusionMinAge:
+        label: Minimum participant age (in years)
+      inclusionMaxAge:
+        label: Maximum participant age (in years)
+      inclusionSex:
+        label: Sex
+      exclusion:
+        label: Exclusion
+      exclusionMinAge:
+        label: Minimum participant age (in years)
+      exclusionMaxAge:
+        label: Maximum participant age (in years)
+      exclusionSex:
+        label: Sex
+      secondaryOutcome:
+        label: Secondary Outcome
+        noData: No secondary outcomes available
+      dataDescription:
+        label: Data Description
+      dataMonitoring:
+        label: Data Monitoring
+      dataMonitoringFile:
+        label: DSMB Charter/Protocol
+      sampleSizeFile:
+        label: Sampling Units/Flow Chart File
+    ethics:
+      title: Ethics & Risk Assessment
+      humanSubject:
+        label: Involvement of Human Subject
+      participantCategories:
+        label: Categories of Involved Participants
+      vulnerableGroups:
+        label: Involvement of Vulnerable Population
+      vulnerablegroup:
+        label: Groups of Vulnerable Population included in the Study
+      safeguards:
+        label: Special Safeguards for Vulnerable Population
+      reimbursementIncentives:
+        label: Reimbursed or incentivized Participants
+      medicalTreatments:
+        label: Use of new medical treatment or test
+      biologicalSamples:
+        label: Collection of biological samples or tissue
+      shippedOutside:
+        label: Will samples be shipped outside the country?
+      reason:
+        label: Reason
+      useOfIonization:
+        label: Use of ionizing radiation
+      involvementOfPain:
+        label: Involvement of pain or psychological distress
+      sensitiveData:
+        label: Collection of sensitive/personal data
+      reproductiveTech:
+        label: Use of assisted reproductive technology types
+      geneticresearch:
+        label: Genetic or genomic research
+      stemCell:
+        label: Stem cell research
+      biologicalRisk:
+        label: Biosafety risk
+      participantLevel:
+        label: Anticipated risk level for participants
+      riskApplies:
+        label: Who may be affected by the identified risks?
+      anticipatedBenefits:
+        label: Anticipated benefits of the research
+      typeOfContents:
+        label: Type of consent to be obtained
+      consentObtainer:
+        label: Who will obtain Consent?
+      languageOfConsent:
+        label: Languages of Consent Form / Participant Information Sheet
+      payment:
+        title: Payment & Compensation
+      freeTreatment:
+        label: Free Treatment for Research-Related Injuries
+      reimbursementExpenditure:
+        label: Participants reimbursed
+      reimbursementIncentive:
+        label: Participants incentivized
+      participantCostBearer:
+        label: Cost of Participation Will Be Beared By
+      saeCompensationSerious:
+        label: Compensation for Serious Adverse Events (SAEs)
+      medicalTreatment:
+        label: Medical Treatment Until Causality is Established
+      ancillaryCare:
+        label: Ancillary Care for Unrelated Illness
+      hasConflictOfInterest:
+        label: Conflict of Interest
+      ConflictOfInterestDesc:
+        label: Description the Potential Conflict of Interest
+
+      confidentialData:
+        label: Confidentiality and Data Protection Measures
+      communicationChange:
+        label: Communication of Protocol Amendments
+    implementationPlan:
+      title: Implementation Plan
+      timeline:
+        title: Timeline
+        dateOfFirstEnrollment: Date of First Enrollment
+        enrollmentCompletionDate: Enrollment Completion Date
+        studyCompletionDate: Study Completion Date
+        recruitmentStatus: Recruitment Status
+      countryRecruitment:
+        title: Countries of recruitment
+        multiCountry: Multi-country Research
+        researchCountry: Countries
+      researchSites:
+        title: Research Sites(Geographical Area)
+        multiSite: Multi-site research
+        institution:
+          institutionName: Institution name
+          noOfBeds: Number of Beds
+          siteContactName: Site Contact Name
+          email: Site Contact Email
+          siteContactPhone: Site Contact Phone
+        nationwideResearchSites: Nationwide Research sites
+        province: Province
+      keyImplementation: Lead Implementing Institute
+
+    sponsorShip:
+      title: Sponsorship and budget
+      selfSponsored:
+        label: Is this protocol self funded/sponsored?
+      sourceOfFunding: Source of funding
+      budgetBreakDown:
+        title: Total Budget Breakdown
+      sponsorShip:
+        title: Sponsorship
+        primarySponsor:
+          title: Primary Sponsor
+          address:
+            label: Address
+          district:
+            label: District
+          state:
+            label: State
+          country:
+            label: Country
+          name:
+            label: Sponsor Name
+          type:
+            label: Sponsor Type
+          budget:
+            label: Estimated Budget
+          currency:
+            label: Budget Local Currency
+          sponsorAgreement:
+            label: Sponsor Grant Agreement
+          sponsorAgreementFile:
+            label: Sponsor Grant Agreement File
+          sponsorAgreementReason:
+            label: Sponsor Grant Agreement Reason
+        secondarySponsor:
+          title: Secondary Sponsor(s)
+        totalBudget:
+          title: Total Budget
+
+    supportingDocuments:
+      title: Documents
+      downloadButtonLabel: Download
+      supplementryDocuments:
+        title: Required Supplementary Documents
+      contentChecklists:
+        title: Protocol Content Checklists
+      mainProtocol:
+        title: Main Protocol
+        columns:
+          version: Version
+          createdAt: Created Date
+        noData: No main protocol has been created yet.
+        downloadButtonLabel: Download
+      additionalDocuments:
+        title: Additional Documents
+        downloadButtonLabel: Download
+        columns:
+          title: Document Title
+          file: File Name
+          uploadedAt: Uploaded On
+    payment:
+      title: Payment Details
+      notice:
+        title: Complete Your Protocol Payment
+        message: Your protocol submission fee is due. Please make the payment of the protocol submission fee to proceed. You can make the payment from the Payment Details tab.
+        buttonLabel: Make Payment
+        pendingTitle: Your Payment Is Pending
+        pendingMessage: You've chosen to pay your protocol submission fee at a later time. Please remember to complete the payment from the Payment Details tab so your protocol review is not delayed.
+        pendingFeeLabel: Protocol Submission Fee
+      bankDetails:
+        title: Bank Details
+        bankName: Bank Name
+        accountName: Account Name
+        accountNumber: Account Number
+        qr: QR Code
+        viewQr: View QR Code
+        copy: Copy
+        copied: Copied!
+      paymentSubmission:
+        title: Make Payment
+        submit: Submit Payment
+        successMsg: Payment submitted successfully!
+      paymentVerificationModal:
+        title: Payment Verification
+        desc: Update the payment verification status and add verification remarks for this protocol
+      paymentMethod:
+        label: Payment Method
+      paymentStatus:
+        label: Payment Verification Status
+      paymentProof:
+        label: Payment Proof
+      paidAmount:
+        label: Deposited/Paid Amount
+      transactionDate:
+        label: Transaction Date
+      paymentRemarks:
+        label: Payment remarks
+      depositedBy:
+        label: Deposited By
+      feeCalculation:
+        title: Fee Calculation
+      alert:
+        sendTitle: Send Payment Alert
+        sendDescription: Send a payment reminder to the protocol submitter to complete the protocol submission fee payment.
+        messageLabel: Message
+        messagePlaceholder: Write your payment reminder message here...
+        defaultMessage: Please submit the protocol submission fee of {{fee}}.
+        sendButtonLabel: Send Alert
+        historyTitle: Payment Alert History
+        emptyHistoryMessage: No payment alerts have been sent yet.
+        sentSuccess: Payment alert sent to the submitter successfully.
+        sentAtLabel: Sent at
+        unreadLabel: New
+        unreadStatusLabel: Unread
+        readLabel: Read
+        pendingBadge: Payment pending
+        feeLabel: Submission fee
+        sentCountLabel: Alerts sent
+        lastSentLabel: Last sent
+        channelHint: The submitter receives this as a notification on the portal.
+        useTemplate: Use default message
+        confirmTitle: Send payment alert?
+        confirmDescription: The following message will be sent to the protocol submitter.
+        noticeTitle: Payment Reminder
+        noticeMessage: The protocol secretary has sent you a reminder to complete the protocol submission fee payment.
+        viewPaymentButton: View Payment Details
+
+    review:
+      title: Review & Approval
+      comments:
+        noComment: No Comments has been added yet!
+        commentToggleLabel: Make visible to submitter
+        editComment: Edit Comment
+        deleteComment: Delete Comment
+        resolveComment: Resolve
+        save: Save
+        cancel: Cancel
+        deleteConfirmTitle: Delete Comment
+        deleteConfirmDesc: This action cannot be undone. This will permanently delete this comment and all its replies.
+      actions:
+        forwardToLS: Forward to Lead Secretary
+        reviewProtocol: Review Protocol
+        forwardToSubmitter: Return to Submitter for Revision
+      tabs:
+        reviewSummary:
+          title: Review Summary
+          # Review Management layout: progress, next step, sections and reviewer rows
+          management:
+            nextStep: Next step
+            goToStep: Go to step
+            allSections: All
+            today: today
+            noFlaggedComments: No flagged comments, everything is addressed
+            noFlaggedCommentsDesc: Comments flagged for the submitter will appear here.
+            # Prefixes of relative dates ("due in 3 days", "Held 2 days ago")
+            duePrefix: due
+            heldPrefix: Held
+            expandSection: Expand section
+            collapseSection: Collapse section
+            steps:
+              type: Review type
+              reviewers: Reviewers
+              reviews: Reviews
+              meeting: Board meeting
+              decision: Decision
+              withChairperson: With Chairperson
+            sections:
+              reviewType: Review type
+              flaggedComments: Flagged comments
+              flaggedCommentsSummary: Comments flagged to be sent to the submitter
+              meeting: Board meeting
+              meetingHeld: Held on {{date}}
+              meetingHeldWithDecision: 'Held on {{date}} · Decision: {{decision}}'
+              meetingMarked: Marked for the board meeting
+              meetingReady: Ready to be marked for a board meeting
+              decision: Decision
+              decisionSummary: Approve the protocol, send it for revision, or decline it
+            reviewers:
+              progress: '{{completed}} of {{total}} reviews completed'
+              overdue: '{{count}} overdue'
+          # Guided Review Summary for the secretariat: next step, who is assigned, steps in order
+          workflow:
+            commentResolved: Resolved
+            nextStep: Next step
+            waiting: Waiting
+            current: Current step
+            expand: Expand step
+            collapse: Collapse step
+            assigned:
+              title: Assigned to
+              lead: Lead Secretary
+              assistant: Assistant Secretary
+              site: Site Secretary
+              none: Not assigned
+              since: Since {{date}}
+              assign: Assign
+            personState:
+              invited: Invited
+              reviewing: Reviewing
+              overdue: Overdue
+              completed: Completed
+              declined: Declined
+              removed: Unassigned
+            history:
+              title: No longer on this protocol ({{count}})
+              on: '{{state}} on {{date}}'
+              reason: 'Reason: {{reason}}'
+              previously: Previously
+            steps:
+              type: Review type
+              reviews: Reviews
+              meeting: Board meeting
+              decision: Decision
+              withChairperson: With the Chairperson
+            next:
+              chooseReviewType: Choose how this protocol will be reviewed.
+              waitReviewType: Waiting for the lead secretary to choose the review type.
+              withChairperson: The protocol is with the Chairperson for a decision.
+              withResearcher: 'The protocol has been sent for revision ({{decision}}). Waiting for the researcher to resubmit.'
+              withResearcherPlain: The protocol has been sent for revision. Waiting for the researcher to resubmit.
+            actions:
+              chooseReviewType: Choose review type
+              assignReviewer: Assign reviewer
+              viewReviews: View reviews
+              goToMeeting: Go to board meeting
+              goToDecision: Go to decision
+            type:
+              choose: Not chosen yet
+            reviews:
+              progress: '{{completed}} of {{total}} reviews completed'
+              overdue: '{{count}} overdue'
+              summary: '{{progress}} reviews completed'
+              summaryPlain: Reviewers and their progress
+              upcoming: Available after the review type is chosen
+              none: No reviewers assigned yet.
+              assign: Assign reviewer
+              manage: Manage reviewers
+              due: due
+              submitted: submitted
+            meeting:
+              held: Held on {{date}}
+              heldWithDecision: 'Held on {{date}} · Decision: {{decision}}'
+              marked: Marked for the board meeting
+              ready: Ready to be marked for a board meeting
+              upcoming: Available after all reviews are in
+            decision:
+              summary: Approve the protocol, send it for revision, or decline it
+              made: The decision was made
+              upcomingMeeting: Available after the board meeting decision is recorded
+              upcomingReviews: Available after the reviews are in
+              returned: Sent for revision. Waiting for the researcher to resubmit
+              toResearcher: 'Comments that will go to the researcher ({{count}})'
+              showAll: 'Show all comments ({{count}})'
+              showLess: Show fewer
+              readMore: Read more
+              readLess: Show less
+              replies: 'Replies: {{count}}'
+            screening:
+              steps:
+                lead: Lead secretary assigned
+                screening: Screening
+                decision: Screening decision
+                yourScreening: Your screening
+                leadDecision: Lead secretary's decision
+              next:
+                assign: New submission. Assign it to yourself to start screening.
+                start: Screen the protocol yourself, or assign an assistant secretary to screen it.
+                rescreen: 'The researcher resubmitted with updates. Re-screen the revised protocol (round {{round}}).'
+                waitingAssistant: '{{name}} is screening this protocol.'
+                resubmittedWaiting: 'The researcher resubmitted with updates. {{name}} may re-screen the revised protocol (round {{round}}); you can decide without waiting.'
+                resubmittedAssistantDone: '{{name}} completed the round {{round}} screening of the resubmission. Review the comments and decide.'
+                assistantDone: '{{name}} completed the screening. Review the comments and decide.'
+                decide: Review your comments, then return the protocol to the researcher or complete the screening.
+                withResearcher: Sent back to the researcher. Waiting for the resubmission.
+              actions:
+                assignToMe: Assign to me
+                startScreening: Start screening
+                screenYourself: Screen it yourself
+                assignAssistant: Assign assistant secretary
+                goToDecision: Go to decision
+                openForm: Open the protocol
+              lead:
+                assigned: '{{name}} · since {{date}}'
+                none: Not assigned yet
+              screening:
+                by: '{{name}} is screening'
+                doneBy: '{{name}} completed the screening'
+                byYou: Screened by you
+                notStarted: Not started
+                resubmitted:
+                  round: 'Resubmitted · Round {{round}}'
+                  note: 'The researcher resubmitted the protocol with updates. This is screening round {{round}}.'
+                  by: '{{name}} is screening the resubmission (round {{round}})'
+                  doneBy: '{{name}} completed the round {{round}} screening'
+                  byYou: 'Round {{round}} screened by you'
+                  notStarted: 'Round {{round}} not started'
+                choose: Add your comments on the protocol form.
+                chooseWithDelegate: Add your comments on the protocol form, or let an assistant secretary screen it.
+              decision:
+                ready: No open flagged comments. You can complete the screening.
+                withFlagged: '{{count}} flagged comment(s): return the protocol to the researcher, or resolve them to complete the screening.'
+                upcoming: Available after the screening
+                returned: Returned to the researcher
+              assistant:
+                next: Screen the protocol, add your comments on the form, then forward it to the lead secretary.
+                nextResubmitted: 'The researcher resubmitted with updates: this is screening round {{round}}. Check their responses to the earlier comments and the changes, then decide.'
+                resubmittedNote: 'The researcher resubmitted the protocol with updates. You are screening round {{round}}.'
+                roundCommentCount: '{{count}} comment(s) added in round {{round}}'
+                earlierCommentCount: '{{count}} comment(s) from earlier rounds'
+                overallComment: Your overall comment
+                earlierOverallComment: Your overall comment from the previous round
+                submitted: 'You submitted your screening {{date}}. The lead secretary takes the next action.'
+                submittedShort: 'Submitted {{date}}'
+                commentCount: '{{count}} comment(s) added'
+                viewComments: View your comments
+                leadDecides: The lead secretary returns the protocol to the researcher or completes the screening.
+          secretaryConflict:
+            secretary:
+              title: Review actions delegated due to conflict of interest
+              message: A conflict of interest has been recorded for the assigned Protocol Secretary. All Secretary and Admin Secretary actions for this protocol have been delegated to the Protocol Admin. You can continue to view the protocol, but no secretary action is required from you.
+            protocolAdmin:
+              title: Secretary actions delegated to you
+              message: The assigned Protocol Secretary has a recorded conflict of interest. As Protocol Admin, you are responsible for all Secretary and Admin Secretary actions for this protocol through final approval.
+          assignLabel: Assign Assistant Secretary
+          assignDesc: Select the Assistant Secretary who will be responsible for the initial screening, coordination, and processing of this research protocol.
+          assignButtonLabel: Assign Assistant Secretary
+          assignSecretaryFields:
+            remarks:
+              label: Remarks
+              placeholder: Type your remarks here...
+            submitButtonLabel: Submit
+            successTitle: Assistant secretary assigned
+            successMessage: '{{name}} has been assigned as the assistant secretary successfully.'
+          myComments:
+            title: My Comments
+            recommendationLabel: Overall Comment
+          decision:
+            title: Make a decision about this submission
+            inputs:
+              decision:
+                label: Protocol Decision
+                placeholder: Select your decision
+              comment:
+                label: Recommended Comments
+                placeholder: Provide reasoning for your decision
+            submitButtonTitle: Draft Your Decision Letter
+            submitButtonDesc: Create a draft version of your official decision letter here.
+            submitButtonLabel: Draft your decision letter here
+            declineButtonLabel: Decline Protocol
+            forwardToChairmanButtonLabel: Forward to Chairperson
+            approveButtonLabel: Approve Protocol
+            approveNeedsResolved: Approved is available once all flagged comments are resolved.
+            view:
+              title: Decision about this Submission by Lead Secretary
+              subTitle: Decision Letter
+              desc: Draft version of your official decision letter
+              previewButtonLabel: Preview
+              downloadButtonLabel: Download
+            modal:
+              title: Draft Decision Letter
+              desc: Review and edit the decision letter for this protocol, then save it.
+              cancelButtonLabel: Cancel
+              submitButtonLabel: Save
+            declineModal:
+              title: Decline Protocol
+              desc: Are you sure you want to decline this protocol?
+              cancelButtonLabel: Cancel
+              submitButtonLabel: Confirm
+            approveModal:
+              title: Approve Protocol
+              desc: Are you sure you want to approve this protocol?
+              cancelButtonLabel: Cancel
+              submitButtonLabel: Confirm
+              successTitle: Protocol approved
+              successMessage: The protocol was approved successfully.
+          meeting:
+            title: Schedule for a Meeting
+            meetingReady: Ready for Meeting Schedule
+            meetingScheduled: Scheduled for Board Meeting
+            meetingCompleted: Board Meeting Completed
+            outcome:
+              heldOn: Meeting held on {{date}}
+              decision: Decision
+              technicalIssues: Technical issues
+              ethicalIssues: Ethical issues
+              informedConsentIssues: Informed consent issues
+              remarks: Remarks
+            meetingReadyDesc:
+              Protocol will be moved to Meeting Management section for
+              scheduling a Board Meeting.
+            meetingScheduledDesc: Protocol have been scheduled to Meeting Management section of Board Meeting.
+            btnLabel: Mark this Protocol to be presented in Board Meeting
+            returnDesc: If the reviews call for changes first, return it to the submitter for a minor or major revision instead.
+            returnBtnLabel: Return to Submitter
+            remove:
+              btnLabel: Remove from Meeting List
+              title: Remove from the meeting list
+              desc: The protocol will no longer wait for a board meeting. You can mark it again later.
+              confirm: Remove
+              cancel: Cancel
+            modal:
+              title: Reason for a Meeting
+              desc: Select the reason for this meeting. The protocol will be moved to Meeting Management section for scheduling Full Board Meeting.
+              reason:
+                label: Meeting Reason
+                placeholder: Select Reason for this Meeting
+              submitButtonLabel: Add to Meeting
+              cancelButtonLabel: Cancel
+              openMeeting:
+                label: This IRC already has a meeting being prepared or scheduled
+                keep: Keep for the next meeting
+                add: Add to the meeting on {{date}}
+                addScheduledHint: The meeting is already scheduled. The protocol is added as a pending change; update the agenda and confirm the change to notify participants.
+                datePassed: 'The scheduled meeting on {{date}} has passed and is not completed yet, so the protocol is kept for the next meeting. Complete that meeting from the meetings page.'
+              addedPending:
+                title: Added as a pending change
+                desc: Added to the meeting on {{date}} as a pending change. Update the agenda and confirm the change to notify participants.
+                goToMeeting: Go to meeting
+                later: Later
+            pendingConfirmation: Added to the meeting on {{date}}. Waiting for the secretary to confirm the change.
+            invited: 'You are invited to the board meeting on {{date}}. The IRC secretary manages the meeting; you record the final decision after it is held.'
+          LS:
+            title: Assigned Lead Secretary
+            unassignButtonLabel: Unassign Myself
+            commentTitle: List of Comments
+            unassignModal:
+              title: Unassign Yourself ?
+              desc: You're about to unassign yourself as lead secretary for this protocol. If unassigned, the secretary will no longer have access to this protocol for screening.
+              submitButtonLabel: Submit
+            forwardToChairmanModal:
+              title: Forward to Chairperson
+              desc: Are you sure you want to approve this protocol? After approval, this protocol will be sent to the Chairperson for final approval.
+              reason:
+                label: Reason
+                placeholder: Enter your reason here...
+          assistantSecretary:
+            title: Assigned Assistant Secretaries
+            unassignButtonLabel: Unassign as reviewer
+            reassignButtonLabel: Reassign as reviewer
+            unassignModal:
+              title: Unassign Assistant Secretary
+              desc: Are you sure you want to unassign this assistant secretary? If unassigned, the assistant secretary will no longer have access to this protocol.
+              submitButtonLabel: Submit
+          submitter:
+            revision:
+              label: Revision requested
+              message: 'The IRC has returned your protocol with {{count}} comment(s) in {{sections}} section(s). Address each one in the form, then resubmit your protocol.'
+              messageNoComments: The IRC has returned your protocol for revision. Read the overall comments, update the form, then resubmit your protocol.
+              revise: Revise the protocol
+              sectionsTitle: Comments to address
+              sectionsDesc: Grouped by the section of the form they refer to, in the order of the form.
+              commentCount: '{{count}} comment(s)'
+              openSection: Open this section
+              resubmittedLabel: Resubmitted
+              resubmittedMessage: 'You responded to {{responded}} of {{count}} comment(s) and resubmitted your protocol. The IRC is now reviewing your revision; you will be notified of the outcome.'
+              responsesTitle: Comments and your responses
+              yourResponse: Your response
+              noResponse: No response given
+              yourOverallResponse: Your overall response
+            pendingActions:
+              title: Flagged Comments
+              desc: The IRC has reviewed your initial submission and has requested additional details or clarifications. Please review the comments and resubmit your revised protocol to proceed with the screening process.
+            overallComments:
+              title: Reviewers' Overall Comments
+              desc: Overview of the overall comments provided by the protocol reviewers.
+              secretaryTitle: Secretary Overall Comment
+              assistantSecretaryTitle: Assistant Secretary Overall Comment
+              reviewerTitle: Reviewer {{number}} Overall Comment
+          assistantDecision:
+            title: Protocol Decision
+            desc: All the reviews are in and there are flagged comments. You can send the protocol to the researcher for revision.
+            descWithOwnComments: All the reviews are in and there are flagged comments. You can send the protocol to the researcher for revision, or notify the Lead Secretary to review your comments.
+            sendForRevision: Send for Revision
+            waitingForReviews: The reviewers are still reviewing this protocol. You will be notified when all the reviews are completed; you can then add your comments and notify the Lead Secretary or send the protocol for revision.
+          secretary:
+            flaggedComments:
+              title: Flagged Comments
+              desc: Comments flagged to be sent to the submitter. Resolve the ones that are addressed, or keep selected ones internal so the submitter does not see them.
+            noFlaggedComments: There are no flagged comments. You can complete the screening.
+            noFlaggedCommentsAssistant: There are no flagged comments. You can complete the screening, or forward the protocol to the Lead Secretary with your comments.
+            pendingActions:
+              title: Pending actions
+              desc: The submitter has provided a revised version of the protocol in response to your previous request. Review the revised submission and mark the screening as complete if satisfactory.
+            forwardSubmitterModal:
+              title: Return to Submitter
+              desc: Send this protocol to the submitter for further review.
+              submitButtonLabel: Submit
+              defaultRemark: Please review all the flagged comments and take the necessary action to address the concerns raised by the secretary and the reviewers. Reply to each comment to explain the changes made, then resubmit the revised protocol.
+            forwardLSModal:
+              title: Forward to Secretary
+              desc: Send this protocol to the secretary for further review & forward to the submitter.
+              submitButtonLabel: Submit
+            resubmitReviewModal:
+              title: Resubmit Review to Secretary
+              desc: Resubmit your review for this protocol to the secretary for further review.
+              submitButtonLabel: Resubmit
+          chairperson:
+            next: The lead secretary forwarded this protocol for your final decision. Look through the reviews, then approve it, decline it, or send it back to the lead secretary for revision.
+            nextWithComments: 'You have added {{count}} comment(s) in {{sections}} section(s). When you are ready, make your final decision below.'
+            goToDecision: Go to decision
+            waiting: The protocol is with the lead secretary. It comes to you once it is forwarded for your final decision.
+            sentBack: You sent your decision to the lead secretary. It comes back to you if it is forwarded for a final decision again.
+            yourDecision: Your decision
+            yourOverallComment: Your overall comment
+            commentsTitle: 'Your comments ({{count}})'
+            commentsDesc: Grouped by the section of the form, in form order.
+            commentCount: '{{count}} comment(s)'
+            openSection: Open this section
+            decisionTitle: Your final decision
+            decisionDesc: Approve the protocol with its decision letter, decline it, or send it back to the lead secretary for a minor or major revision.
+          reviewer:
+            title: Assigned Reviewers
+            assignButtonLabel: Assign Reviewer
+            assignTitle: Structure Review Form
+            assignSubtitle: Assign Reviewers
+            assignDesc: You can assign both internal IRC Members and external reviewers. Reviewers with scheduled resignations will be disabled for selection. It is recommended to avoid assigning reviewers with a high number of pending reviews to ensure timely feedback.
+            remarksLabel: Remarks
+            declineReasonLabel: Declination Reason
+            technicalExpertise: Technical Expertise
+            reviewTime: Average Review Time
+            reviewPending: Review Pending/Completed
+            forwardToLSBtnLabel: Forward to Secretary
+            assignDisabledApproved: The protocol is approved, so reviewers can no longer be assigned.
+            assignDisabledClosed: The protocol is no longer under review, so reviewers can no longer be assigned.
+            summary:
+              next: 'You have added {{count}} comment(s) in {{sections}} section(s). When you have finished, submit your review with your decision and overall comment.'
+              submit: Submit your review
+              submitted: 'You submitted your review {{date}}. The lead secretary takes it from here; you will be notified if anything else is needed.'
+              yourDecision: Your decision
+              yourOverallComment: Your overall comment
+              commentsTitle: 'Your comments ({{count}})'
+              commentsDesc: Grouped by the section of the form, in form order. Open a section to add or edit comments.
+              commentsDescSubmitted: Grouped by the section of the form, in form order.
+              commentCount: '{{count}} comment(s)'
+              openSection: Open this section
+              continue: Continue reviewing the protocol
+            resubmitToLSBtnLabel: Resubmit Review to Secretary
+            updateDeadlineModal:
+              inputLabel: Deadline
+              description: Please select a deadline for this protocol
+              confirmButtonLabel: Confirm
+              cancelButtonLabel: Cancel
+            reviewerStatus:
+              title: Assigned Reviewer Status
+              subDesc: You have accepted to review this protocol as a reviewer
+              desc: You are assigned to review this protocol
+              deadline: Deadline
+          reviewType:
+            title: Review Type Selected
+            changeButtonLabel: Change Review Type
+            changeHint: The review type can be changed until the protocol is
+              marked for a board meeting, or a decision letter is drafted. It
+              can be changed again after the meeting is completed.
+            flaggedCommentsNotice: >-
+              The review type can't be changed right now because this protocol
+              contains flagged comments. Please resolve all flagged comments,
+              and you'll be able to change the review type afterward.
+            lockedReviewersPending: >-
+              The review type can't be changed until all assigned reviewers
+              have completed their reviews.
+            lockedMeetingScheduled: >-
+              The review type can't be changed while this protocol is marked
+              for a board meeting. It can be changed after the meeting is
+              completed.
+            lockedMeetingCompleted: >-
+              The review type can no longer be changed because the Full Board
+              meeting for this protocol has been completed.
+            lockedDecisionLetter: >-
+              The review type can no longer be changed because a decision
+              letter has already been drafted for this protocol.
+            lockedBoth: >-
+              The review type can no longer be changed because the protocol is
+              marked for a board meeting and a decision letter has already
+              been drafted.
+            cancelButtonLabel: Cancel
+            savedToast:
+              title: Success
+              message: Review type updated successfully.
+        commentHistory:
+          title: Comment History
+        # One place for every reviewer's and the secretariat's comments
+        reviewerComments:
+          title: Reviewers & Comments
+          desc: Everyone's comments on this submission, by form section. Choose a person or a section to narrow them down.
+          descSubmitter: The comments the IRC sent to you on this submission, by form section.
+          byPerson: Comments by
+          bySection: Form section
+          everyone: Everyone
+          currentPeople: On this protocol
+          pastPeople: No longer on this protocol
+          allSections: All sections
+          commentCount: '{{count}} comment(s)'
+          select: Select comment
+          groupBy: Group by
+          groupBySection: Section
+          groupByPerson: Person
+          openInForm: Open in form
+          forResearcherNote: '{{count}} flagged comment(s) for the researcher. They are sent back to the researcher, who must address them before resubmitting.'
+          details: Details
+          submittedOn: 'Submitted {{date}}'
+          dueOn: 'Due {{date}}'
+          status:
+            all: All
+            to_send: For the researcher
+            internal: Internal
+            resolved: Resolved
+          tags:
+            toSend: For the researcher
+            internal: Internal
+            resolved: Resolved
+          bulk:
+            selectAll: Select all
+            keepInternal: Keep selected internal ({{count}})
+            resolveAll: Resolve all
+            resolve: Resolve
+            resolveSelected: Resolve selected ({{count}})
+            resolveTitle: Resolve the selected comments?
+            resolveDesc: The {{count}} selected comment(s) and their replies will be marked as resolved and will no longer be sent to the researcher.
+            cancel: Cancel
+          noMatchTitle: No comments here
+          noMatchDesc: Try another person, section or filter.
+          emptyTitle: No comments yet
+          emptyDesc: Comments appear here as reviewers and the secretariat add them.
+          emptySubmitter: Comments from the IRC appear here when the protocol is sent back to you.
+          viewComments: View comments ({{count}})
+          roles:
+            chairman: Chairperson
+            secretary: Secretary
+            assistantSecretary: Assistant Secretary
+            admin: IRC Admin
+            siteSecretary: Site Secretary
+            reviewer: Reviewer
+            reviewerNumber: Reviewer {{number}}
+            submitter: Researcher
+        decision:
+          title: Decision History
+          desc: Your decisions regarding this protocol.
+          decisionDate: Decision Date
+          noDecision:
+            title: No Decisions taken yet.
+            desc:
+              There is no decision taken for this protocol. All decisions for
+              this protocol will be displayed here.
+      inputs:
+        selectReviewType:
+          label: Select Review Type
+          options:
+            exemptFromReview: Exempt from Review
+            expeditedReview: Expedited Review
+            fullboardReview: Full Board Review
+        justifySelection:
+          label: Justify your selection
+          placeholder: Select...
+        reason:
+          label: Please specify
+          placeholder: Type your justification
+      btnText: Save Review Type
+  statusPage:
+    submitter:
+      initialScreening:
+        initialSubmission:
+          message: 'Your protocol has been successfully submitted and is currently under initial screening. No issues have been raised at this stage. You will be notified if additional information or clarification is required.'
+        pendingResubmission:
+          message: 'This protocol has been returned for revision. Please review the comments and suggestions, revise your proposal accordingly, and submit the revised proposal along with all the required documents to facilitate further review and processing of your study.'
+        revisedResubmission:
+          message: 'You have submitted a revised version of your protocol in response to Member Secretary feedback. The Member Secretary is currently reviewing your revised submission. You will be notified once the screening decision is made.'
+      underReview:
+        initialSubmission:
+          message: 'The initial screening of your protocol has been completed. Your submission is now under review by the Institutional Review Committee (IRC). Please wait until further action or clarification is requested.'
+        pendingResubmission:
+          message: 'This protocol has been returned for revision. Please review the comments and suggestions, revise your proposal accordingly, and submit the revised proposal along with all the required documents to facilitate further review and processing of your study.'
+        revisedResubmission:
+          message: 'You have submitted a revised version of your protocol in response to Member Secretary feedback. The Member Secretary is currently reviewing your revised submission. You will be notified once the review decision is made.'
+        underChairmanReview:
+          message: 'Your protocol is currently under the Chairperson’s final review. The review process will be completed once this step is finalized. Please wait until the final decision or any further instructions are communicated to you.'
+
+    secretary:
+      initialScreening:
+        initialSubmission:
+          message: 'This protocol has been newly submitted and is awaiting initial screening. Please review the submission and assess its completeness.'
+        pendingResubmission:
+          message: 'Additional information was requested from the submitter. No action required until the submitter provides the updated documents.'
+        revisedResubmission:
+          message: 'The submitter has provided a revised version of the protocol in response to your previous request. Review the revised submission and mark the screening as complete if satisfactory.'
+      underReview:
+        initialSubmission:
+          message: 'The initial screening of the protocol has been completed. The protocol is now in the review phase, where the review type needs to be assigned and the final decision will be determined. Please proceed with assigning the review type and completing the review process.'
+        pendingResubmission:
+          message: 'The review team has identified certain issues and provided feedback on your protocol. Please review the comments carefully and make the necessary revisions or clarifications. The protocol will proceed for approval once the required updates have been submitted.'
+        revisedResubmission:
+          message: 'The submitter has revised the protocol based on the feedback provided by the review team and resubmitted it. Please review the updated submission and take the necessary action to proceed with the approval process.'
+        underChairmanReview:
+          message: 'The protocol has been forwarded to the Chairperson for final review. The review process will be completed once the Chairperson provides the final decision. No further action is required from your side at this stage.'
+      # Under review, by where the review stands (review_and_approval.review_state.key)
+      reviewState:
+        assign_reviewers: 'The review type has been selected. Please assign reviewers to start the review of this protocol.'
+        replace_declined: 'A reviewer has declined the review invitation. Please assign another reviewer so that the review can continue.'
+        waiting_acceptance: 'Reviewers have been assigned to this protocol. Waiting for them to accept the review invitation.'
+        reviews_in_progress: 'The protocol is being reviewed by the assigned reviewers ({{progress}}). The decision can be taken once all the reviewers have locked their reviews.'
+        review_overdue: 'One or more reviewers have missed the review deadline. Please follow up with them so that the review can be completed.'
+        review_resubmission: 'The submitter has resubmitted the revised protocol. Please reassign the reviewers for the revised protocol, or take the decision.'
+        reviews_in: 'All the assigned reviewers have locked their reviews. Please go through the reviews and take the protocol decision.'
+        mark_for_meeting: 'All the reviews are completed. Please mark this protocol to be presented in the next board meeting.'
+        waiting_meeting: 'This protocol has been marked for the board meeting. The decision will be recorded after the meeting.'
+        meeting_held: 'This protocol has been discussed in the board meeting. Please record the meeting decision.'
+        meeting_decided: 'The board meeting has decided: {{decision}}. Please take the next step as decided: approve the protocol, send it for revision, or draft the decision letter and forward it to the Chairperson.'
+        exempt_decide: 'This protocol is exempt from review. Please take the decision, or draft the decision letter and forward it to the Chairperson.'
+
+    assistantSecretary:
+      initialScreening:
+        initialSubmission:
+          message: 'You have been assigned as the Assistant Secretary to review this protocol. Please go through the submission carefully. If you find any issues in any section, you may add comments on the respective sections. If everything appears satisfactory, provide your overall comments and submit the review to the Lead Secretary.'
+      underReview:
+        initialSubmission:
+          message: The initial screening of the protocol has been completed by the Lead Secretary. The protocol is currently under review. Please wait until the Lead Secretary assigns the review type and provides further instructions.
+        pendingResubmission:
+          message: 'The review team has raised some issues and provided feedback on the protocol. The protocol is currently pending resubmission from the submitter’s side. Please wait until the submitter addresses the feedback and resubmits the revised protocol for further review.'
+        revisedResubmission:
+          message: 'The submitter has revised the protocol based on the review team’s feedback and resubmitted it. The protocol is now under review by the Secretary. You can also view the revised submission, review the updates, and provide your feedback or additional comments as needed to support the review process.'
+        underChairmanReview:
+          message: 'The protocol has been forwarded to the Chairperson for final review. The review process will be completed once the Chairperson provides the final decision. No further action is required from your side at this stage.'
+      # Under review, by where the review stands (review_and_approval.review_state.key)
+      reviewState:
+        assign_reviewers: 'The review type has been selected. The Lead Secretary will assign the reviewers.'
+        replace_declined: 'A reviewer has declined the review invitation. The Lead Secretary will assign another reviewer.'
+        waiting_acceptance: 'Reviewers have been assigned to this protocol. Waiting for them to accept the review invitation.'
+        reviews_in_progress: 'The protocol is being reviewed by the assigned reviewers ({{progress}}).'
+        review_overdue: 'One or more reviewers have missed the review deadline. The review is still in progress.'
+        review_resubmission: 'The submitter has resubmitted the revised protocol. The Lead Secretary can reassign the reviewers or take the decision.'
+        reviews_in: 'All the assigned reviewers have completed their reviews. Please go through the reviews and flagged comments.'
+        mark_for_meeting: 'All the reviews are completed. The protocol can now be marked for the board meeting.'
+        waiting_meeting: 'This protocol has been marked for the board meeting. The decision will be recorded after the meeting.'
+        meeting_held: 'This protocol has been discussed in the board meeting. The Lead Secretary will record the meeting decision.'
+        meeting_decided: 'The board meeting has decided: {{decision}}. The Lead Secretary will take the next step as decided.'
+        exempt_decide: 'This protocol is exempt from review. The Lead Secretary will take the decision.'
+
+    chairman:
+      underReview:
+        initialSubmission:
+          message: ''
+        pendingResubmission:
+          message: ''
+        revisedResubmission:
+          message: ''
+        underChairmanReview:
+          message: 'This protocol has been forwarded to you for final review. Please review the submitted documents, assess the reviewers and secretaries recommendations, and provide your decision.'
+
+    initialSubmission:
+      title: Initial Submission
+      desc: No review or approval actions have been taken for this protocol yet. To proceed, please assign yourself as the Member Secretary and start reviewing this protocol.
+      checkBoxLabel: Assign this protocol to me for screening and review
+      buttonLabel: Start Review
+    reviewApplication:
+      title: Review Protocol Application
+      invitedDesc: Please decide whether to accept or reject this review assignment.
+      acceptedDesc: You have been assigned to review this protocol. You can now access all sections and start your review process.
+      completedTitle: Review Completed
+      completedDesc: You submitted your review on {{date}}. The secretary will proceed with the decision. You can still view the protocol and your comments.
+      acceptBtnLabel: Accept Review Assignment
+      rejectBtnLabel: Reject Protocol
+      startReviewBtnLabel: Start Reviewing
+      rejectModal:
+        title: Decline Protocol for Review
+        desc: Are you sure you want to decline this protocol for reviewing? This action will be logged.
+        submitButtonLabel: Confirm
+        cancelButtonLabel: Cancel
+        input:
+          label: Reason for Declination
+          placeholder: Write your reason...
+      acceptModal:
+        title: Accept Protocol for Review
+        desc: Are you sure you want to accept this protocol for reviewing?
+        subDesc: After accepting, you will be assigned to review this protocol. You can now access all sections and start your review process.
+        submitButtonLabel: Confirm
+        cancelButtonLabel: Cancel
+
+postApproval:
+  title: Post Approval
+
+  viewLabel: View Details
+  assignReviewerLabel: Assign Reviewer
+
+  notificationLetter:
+    modal:
+      title: Draft Notification Letter
+      desc: Review and edit the notification letter for this report, then save it.
+      inputs:
+        label: Notification Letter
+
+      buttons:
+        submit: Save Notification Letter
+        cancel: Cancel
+
+  summary:
+    reviewRequests:
+      title: Pending Review Requests
+      desc:
+        You have {{count}} pending reports requests to review. Please review these
+        requests and provide your feedback. Once you have provided your
+        feedback, your feedback will submitted to the secretary.
+      noDataDesc: You have no pending report requests to review. Once report requests are assigned to you for review, they will be displayed here.
+  amendmentRequests:
+    title: Amendment Requests
+    desc: Manage protocol amendments & modifications.
+
+  monitoringVisits:
+    title: Monitoring Visits
+    desc: View scheduled and completed monitoring visits.
+
+  protocolDeviations:
+    title: Protocol Deviations
+    desc: Track and review protocol deviation reports.
+
+    submissionModal:
+      title: Protocol Deviation
+      desc: This form is used to report any deviation from the approved research protocol, including details of the incident, reasons, and corrective actions taken.
+      inputs:
+        title:
+          label: Deviation Title
+          placeholder: Example:/ Delay in Informed Consent Process
+        description:
+          label: Description of Deviation
+          placeholder: Describe the deviation...
+        file:
+          label: Deviation Document
+          placeholder: Upload Document
+      submitButtonLabel: Submit Deviation
+      cancelButtonLabel: Cancel
+
+  protocolSAEs:
+    title: Serious Adverse Events
+    desc: Monitor and report serious adverse events.
+
+  progressReports:
+    title: Progress Reports
+    desc: Continuing review and progress reports.
+
+    reportDetails: Report Details
+    submissionBtnLabel: Submit Progress Report
+
+    form:
+      title: Progress Report
+      desc: You are about to submit this protocol for a progress report. You may add a note for additional details. You can monitor multiple protocols in a single visit.
+      inputs:
+        description:
+          label: Description of Progress Report
+          placeholder: Describe the report...
+        file:
+          label: Upload Progress Report (if any)
+          placeholder: Upload Document
+      buttons:
+        submit: Submit Progress Report
+
+  protocolFinalReports:
+    title: Final Report
+    desc: View final study report submissions.
+
+    submissionModal:
+      title: Final Report
+      desc: Submit the final monitoring report with relevant details and attach any supporting documents for record and review.
+      inputs:
+        title:
+          label: Final Report Title
+          placeholder: Example:/ Delay in Informed Consent Process
+        description:
+          label: Description of final report
+          placeholder: Describe the final report...
+        file:
+          label: Final Report Document
+          placeholder: Upload Document
+      submitButtonLabel: Submit Final Report
+      cancelButtonLabel: Cancel
+  protocolMonitoringVisitReports:
+    title: Monitoring Visit Report
+    desc: View monitoring visit study report submissions.

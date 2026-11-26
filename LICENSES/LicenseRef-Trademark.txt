@@ -1,0 +1,6 @@
+All rights reserved.
+
+This file contains a name, logo or emblem belonging to the organisation named
+as its copyright holder. It is not licensed under the MIT License or any other
+licence in this repository. It may only be used with that organisation's
+prior permission.

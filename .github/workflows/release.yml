@@ -1,0 +1,199 @@
+name: Release
+
+# Pushing a tag vX.Y.Z (matching "version" in package.json) runs CI, generates the
+# SBOM with scripts/sbom/generate.sh, signs it and publishes a GitHub Release
+# with the signed SBOM files attached. The release gate in generate.sh (malware,
+# blocking runtime vulnerabilities) fails the run, so a release with an SBOM
+# that fails the gate is never published.
+#
+# To reissue a corrected SBOM for an existing release: Actions > Release > Run
+# workflow, pick the tag in "Use workflow from" and raise "SBOM version".
+#
+# Signing: cosign key pair, see scripts/sbom/README.md ("Signed releases").
+# Nothing is uploaded to the public Sigstore transparency log.
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+    inputs:
+      sbom_version:
+        description: 'SBOM version (raise it when reissuing a corrected SBOM for the same release)'
+        type: string
+        default: '1'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  # cosign v2.6.5, pinned by digest (same image as `make sbom-signing-key`).
+  COSIGN_IMAGE: ghcr.io/sigstore/cosign/cosign:v2.6.5@sha256:ad281047f85c5e1fc6ffbc30c2b55be3b07b4032bef715a12122ce5829619aca
+
+jobs:
+  guard:
+    name: Check tag
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      version: ${{ steps.check.outputs.version }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Tag must match package.json
+        id: check
+        env:
+          SBOM_VERSION: ${{ inputs.sbom_version || '1' }}
+        run: |
+          fail() { echo "::error::$1"; exit 1; }
+          case "$GITHUB_REF" in refs/tags/v*) ;; *) fail "Run this on a v* tag, not $GITHUB_REF." ;; esac
+          version="$(node -p 'require("./package.json").version')"
+          [ "$GITHUB_REF_NAME" = "v$version" ] \
+            || fail "Tag $GITHUB_REF_NAME does not match package.json version $version."
+          [[ "$SBOM_VERSION" =~ ^[1-9][0-9]*$ ]] || fail "SBOM version must be a whole number of 1 or more."
+          [ -s scripts/sbom/cosign.pub ] \
+            || fail "scripts/sbom/cosign.pub is missing; run 'make sbom-signing-key' (scripts/sbom/README.md)."
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+
+  ci:
+    name: CI
+    needs: guard
+    uses: ./.github/workflows/ci.yml
+
+  sbom:
+    name: SBOM, sign and publish
+    needs: [guard, ci]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write # create the GitHub Release
+    env:
+      VERSION: ${{ needs.guard.outputs.version }}
+      SBOM_DOC_VERSION: ${{ inputs.sbom_version || '1' }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # Full history and tags: generate.sh labels the SBOM from the tag and
+          # records the last commit that changed scripts/sbom as its tool version.
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Check signing secrets
+        env:
+          HAS_KEY: ${{ secrets.COSIGN_PRIVATE_KEY != '' }}
+          HAS_PASSWORD: ${{ secrets.COSIGN_PASSWORD != '' }}
+        run: |
+          [ "$HAS_KEY" = true ] && [ "$HAS_PASSWORD" = true ] \
+            || { echo '::error::Set the COSIGN_PRIVATE_KEY and COSIGN_PASSWORD secrets (scripts/sbom/README.md).'; exit 1; }
+
+      - name: Generate SBOM and apply the release gate
+        env:
+          SBOM_WORK_DIR: ${{ runner.temp }}/sbom-work
+        run: scripts/sbom/generate.sh "$GITHUB_REF_NAME"
+
+      - name: Sign
+        env:
+          COSIGN_PRIVATE_KEY: ${{ secrets.COSIGN_PRIVATE_KEY }}
+          COSIGN_PASSWORD: ${{ secrets.COSIGN_PASSWORD }}
+        run: |
+          for tree in sbom/spdx/"$VERSION" sbom/cyclonedx/"$VERSION"; do
+            [ -f "$tree/SHA256SUMS" ] || { echo "::error::$tree was not generated"; exit 1; }
+            for f in "$tree"/SHA256SUMS "$tree"/*.json; do
+              docker run --rm --network none -u "$(id -u):$(id -g)" \
+                -e COSIGN_PRIVATE_KEY -e COSIGN_PASSWORD -v "$PWD/$tree:/w" -w /w "$COSIGN_IMAGE" \
+                sign-blob --yes --key env://COSIGN_PRIVATE_KEY --tlog-upload=false \
+                --output-signature "$(basename "$f").sig" "$(basename "$f")"
+            done
+          done
+
+      - name: Verify signatures with the committed public key
+        # Proves the secret key matches scripts/sbom/cosign.pub, which is what
+        # clients verify against. Plain openssl, as a client without cosign would.
+        run: |
+          for sig in sbom/spdx/"$VERSION"/*.sig sbom/cyclonedx/"$VERSION"/*.sig; do
+            base64 -d "$sig" > "$RUNNER_TEMP/sig.der"
+            openssl dgst -sha256 -verify scripts/sbom/cosign.pub -signature "$RUNNER_TEMP/sig.der" "${sig%.sig}" >/dev/null \
+              || { echo "::error::$sig does not verify against scripts/sbom/cosign.pub"; exit 1; }
+          done
+          (cd sbom/spdx/"$VERSION" && sha256sum -c --quiet SHA256SUMS)
+          (cd sbom/cyclonedx/"$VERSION" && sha256sum -c --quiet SHA256SUMS)
+          echo "all signatures and checksums verified"
+
+      - name: Package release assets
+        run: |
+          out="$RUNNER_TEMP/assets"
+          mkdir -p "$out"
+          spdx=sbom/spdx/"$VERSION" cdx=sbom/cyclonedx/"$VERSION"
+          for f in irerp-fe.spdx.json irerp-fe.runtime.spdx.json; do
+            cp "$spdx/$f" "$out/${f/irerp-fe/irerp-fe-$VERSION}"
+            cp "$spdx/$f.sig" "$out/${f/irerp-fe/irerp-fe-$VERSION}.sig"
+          done
+          for f in irerp-fe.source.cdx.json irerp-fe.runtime.cdx.json; do
+            cp "$cdx/$f" "$out/${f/irerp-fe/irerp-fe-$VERSION}"
+            cp "$cdx/$f.sig" "$out/${f/irerp-fe/irerp-fe-$VERSION}.sig"
+          done
+          # Full trees (reports, SUMMARY.md, SHA256SUMS and its signature).
+          tar -C sbom/spdx -czf "$out/irerp-fe-$VERSION-sbom-spdx.tar.gz" \
+            --transform "s,^$VERSION,irerp-fe-$VERSION-sbom-spdx," "$VERSION"
+          tar -C sbom/cyclonedx -czf "$out/irerp-fe-$VERSION-sbom-cyclonedx.tar.gz" \
+            --transform "s,^$VERSION,irerp-fe-$VERSION-sbom-cyclonedx," "$VERSION"
+          cp scripts/sbom/cosign.pub "$out/irerp-fe-sbom-cosign.pub"
+          (cd "$out" && sha256sum -- * > SHA256SUMS)
+          ls -l "$out"
+
+      - name: Write release notes
+        run: |
+          {
+            echo "SBOM version **$SBOM_DOC_VERSION**, generated by the Release workflow from \`$GITHUB_REF_NAME\` (\`${GITHUB_SHA::9}\`)."
+            echo
+            sed '1d' sbom/spdx/"$VERSION"/SUMMARY.md
+            echo
+            echo '## Verify the SBOM'
+            echo
+            echo 'Each SBOM file has a `.sig` signature made with the key in `irerp-fe-sbom-cosign.pub`. With cosign:'
+            echo
+            echo '```sh'
+            echo "cosign verify-blob --key irerp-fe-sbom-cosign.pub --insecure-ignore-tlog=true \\"
+            echo "  --signature irerp-fe-$VERSION.spdx.json.sig irerp-fe-$VERSION.spdx.json"
+            echo '```'
+            echo
+            echo 'Or with OpenSSL only:'
+            echo
+            echo '```sh'
+            echo "base64 -d irerp-fe-$VERSION.spdx.json.sig > sig.der"
+            echo "openssl dgst -sha256 -verify irerp-fe-sbom-cosign.pub -signature sig.der irerp-fe-$VERSION.spdx.json"
+            echo '```'
+            echo
+            echo 'Compare the public key with `scripts/sbom/cosign.pub` in the repository.'
+          } > "$RUNNER_TEMP/notes.md"
+
+      - name: Publish GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd "$RUNNER_TEMP/assets"
+          if gh release view "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo "Release exists: replacing the SBOM assets and notes (SBOM version $SBOM_DOC_VERSION)"
+            gh release upload "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --clobber -- *
+            gh release edit "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --notes-file "$RUNNER_TEMP/notes.md"
+          else
+            gh release create "$GITHUB_REF_NAME" --repo "$GITHUB_REPOSITORY" --verify-tag \
+              --title "irerp-fe $GITHUB_REF_NAME" --notes-file "$RUNNER_TEMP/notes.md" -- *
+          fi
+
+      - name: Keep the SBOM as a workflow artifact
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: sbom-${{ github.ref_name }}
+          path: |
+            sbom/
+          if-no-files-found: ignore
+          retention-days: 30

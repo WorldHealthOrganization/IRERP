@@ -1,0 +1,510 @@
+degreeConfig:
+  title: Degree Program
+  btnText: Add Degree
+  placeholderText: search for degree...
+  inputs:
+    label: Name
+    placeholder: Enter Degree Name
+  editDegree:
+    title: Edit Degree
+    desc: This action will edit the selected degree. Users will see this as an option when registering
+    saveBtn: Save
+    cancelBtn: Cancel
+  createDegree:
+    title: Add New Degree
+    desc: Add a new qualification option
+    subDesc: Add new qualification option. Users will be able to select this degree in the registration form.
+    saveBtn: Add Degree
+    cancelBtn: Cancel
+    label: Name
+    placeholderText: Enter Degree Name
+    successText: Degree is successfully updated!
+    # errorText: Error updating the Degree!
+  deleteDegree:
+    title: Remove Degree
+    desc: This action will remove the selected degree from the registration form. Existing users will retain their selected qualification.
+departmentConfig:
+  title: Department Program
+  btnText: Add Department
+  placeholderText: search for department...
+  editDepartment:
+    title: Edit New Department
+    desc: Edit new department for your platform
+    saveBtn: Save
+    cancelBtn: Cancel
+  createDepartment:
+    title: Add New Department
+    desc: Add a new department option
+    subDesc: Users will be able to select this department in the registration form
+    saveBtn: Add Department
+    cancelBtn: Cancel
+    label: Name
+    placeholderText: Enter Department Name
+    successText: Department is successfully updated!
+    errorText: Error updating the Department!
+  deleteDepartment:
+    title: Remove Department?
+    desc: This department will no longer be selectable for new users. Existing users who have selected this department will not be affected.
+
+accrediationConfig:
+  title: Accrediting Agency Program
+  btnText: Add Accrediting Agency
+  placeholderText: search for agency...
+  editAccrediatingAgency:
+    title: Edit Accrediting Agency
+    desc: Edit  agency for your platform
+    saveBtn: Save
+    cancelBtn: Cancel
+  createAccrediatingAgency:
+    title: Add New Accrediting Agency
+    desc: Add a new agency option
+    subDesc: Users will be able to select this agency in the registration form
+    saveBtn: Add Accrediting Agency
+    cancelBtn: Cancel
+    label: Name
+    placeholderText: Enter Accrediting Agency Name
+    successText: Accrediting Agency is successfully updated!
+    errorText: Accrediting Agency with this name already exists.
+  deleteAccrediatingAgency:
+    title: Remove Accrediting Agency?
+    desc: This Accrediting agency will no longer be selectable for new users. Existing users who have selected this agency will not be affected.
+
+expertiseConfig:
+  title: Technical Expertise Program
+  btnText: Add Technical Expertise
+  placeholderText: search for technical expertise...
+  editExpertise:
+    title: Edit Expertise Area
+    desc: This action will edit the selected expertise area. Users will see this as an option when registering
+    saveBtn: Save
+    cancelBtn: Cancel
+  createExpertise:
+    title: Add New Expertise Area
+    desc: Add new expertise area option. Users will be able to select this expertise area in the registration form.
+    subDesc: Users will be able to select this expertise in the registration form
+    saveBtn: Add Expertise
+    cancelBtn: Cancel
+    label: Name
+    placeholderText: Enter Technical Expertise Name
+    successText: Technical Expertise is successfully updated!
+    errorText: Error updating the technical expertise!
+  deleteExpertise:
+    title: Remove Expertise Area
+    desc: This action will remove the selected expertise area from the registration form. Existing users will retain their selected expertise area.
+
+designationConfig:
+  title: Designation Program
+  btnText: Add Designation
+  placeholderText: search for designation...
+  editDesignation:
+    title: Edit New Designation
+    desc: Edit new designation for your platform
+    saveBtn: Save
+    cancelBtn: Cancel
+  createDesignation:
+    title: Add New Designation
+    desc: Add a new designation option
+    subDesc: Users will be able to select this designation in the registration form
+    saveBtn: Add Designation
+    cancelBtn: Cancel
+    label: Name
+    placeholderText: Enter Designation Name
+    successText: Designation is successfully updated!
+    errorText: Error updating the Designation!
+  deleteDesignation:
+    title: Remove Designation?
+    desc: This designation will no longer be selectable for new users. Existing users who have selected this designation will not be affected.
+
+institutionTypeConfig:
+  title: Institution Type Program
+  btnText: Add Institute Type
+  placeholderText: search for insitution type...
+  editInstitution:
+    title: Edit Institution Type
+    desc: Edit institution type for your platform
+    saveBtn: Save
+    cancelBtn: Cancel
+  createInstitution:
+    title: Add New Insitution Type
+    desc: Add a new institution option
+    subDesc: Users will be able to select this institution type in the registration form
+    saveBtn: Add Insitution Type
+    cancelBtn: Cancel
+    label: Name
+    placeholderText: Enter Institution Type Name
+    successText: Institution Type is successfully updated!
+    errorText: Error updating the Insitution Type!
+  deleteInstitutionType:
+    title: Remove Institution Type?
+    desc: This institution type will no longer be selectable for new users. Existing users who have selected this institution type will not be affected.
+
+trainingConfig:
+  title: Training Program
+  btnText: Add Training
+  placeholderText: search for training program...
+  editTraining:
+    title: Edit New Training program
+    desc: Edit new training program for your platform
+    saveBtn: Save
+    cancelBtn: Cancel
+  createTraining:
+    title: Add New Training program
+    desc: Add new training program to your platform
+    saveBtn: Add Training Certificate
+    cancelBtn: Cancel
+    label: Name
+    placeholderText: Enter training program Name
+    successText: Training certificate is successfully updated!
+    errorText: Error updating the training certificate!
+  deleteTraining:
+    title: Remove Training Certificate?
+    desc: This training certificate will no longer be selectable for new users. Existing users who have selected this training certificate will not be affected.
+
+institutionConfig:
+  title: Institution Program
+  btnText: Add Institution
+  placeholderText: search for institution...
+  inputs:
+    name:
+      label: Insitution Name
+      placeholder: Enter your institution's name...
+    acronyms:
+      label: Acronyms
+      placeholder: IGRG
+    country:
+      label: Country
+      placeholder: Select...
+    state:
+      label: State
+      placeholder: Select...
+    city:
+      label: District
+      placeholder: Select...
+    email:
+      label: Email Address
+      placeholder: Provide the official email address of the head of the institution...
+    phone:
+      label: Phone Number
+      placeholder: Enter the official contact number...
+
+  editInstitution:
+    title: Edit Institute
+    desc: This institution details will be edited. The edited institution details will be available immediately for registration selection.
+    saveBtn: Save
+    cancelBtn: Cancel
+  createInstitution:
+    title: Add New Institute
+    desc: Enter the details of the institution you want to add. New institutions will be available immediately for registration selection.
+    subDesc: Add new qualification option. Users will be able to select this degree in the registration form.
+    saveBtn: Add Institution
+    cancelBtn: Cancel
+    label: Name
+    placeholderText: Enter Institute Name
+    successText: Institution is successfully updated!
+    errorText: Error updating the Institution!
+  statusInstitution:
+    title: Deactivate Institution
+    desc: Users will no longer be able to select this institution during registration. Existing users linked to this institution will remain unaffected.
+    subDesc: You can reactivate it anytime.
+    successText: Institution status is successfully updated!
+    errorText: Error updating the Institution status!
+  deleteInstitution:
+    title: Remove Institute
+    desc: This institution will no longer be available for selection. Existing users linked to this institution will remain unaffected.
+  status:
+    activate: Activate Institution
+    activateDesc: Users will no longer be able to select this institution during registration Existing users linked to this institution will remain unaffected
+    deactivate: Deactivate Institution
+    deactivateDesc: Users will no longer be able to select this institution during registration Existing users linked to this institution will remain unaffected
+  buttons:
+    edit: Edit Institution
+    delete: Delete Institution
+
+sponsorConfig:
+  title: Sponsor Program
+  btnText: Add Sponsor
+  placeholderText: search for sponsor...
+  inputs:
+    name:
+      label: Sponsor Name
+      placeholder: Enter sponsor's name...
+    website:
+      label: Website
+      placeholder: www.example.com
+    country:
+      label: Country
+      placeholder: Select...
+    state:
+      label: State
+      placeholder: Select...
+    city:
+      label: District
+      placeholder: Select...
+    street:
+      label: Address
+      placeholder: Enter the address...
+    email:
+      label: Email Address
+      placeholder: Provide the official email address of the sponsor...
+    phone:
+      label: Phone Number
+      placeholder: Enter the official contact number...
+
+  editSponsor:
+    title: Edit Sponsor
+    desc: This sponsor details will be edited. The edited sponsor details will be available immediately for selection.
+    saveBtn: Save
+    cancelBtn: Cancel
+  createSponsor:
+    title: Add New Sponsor
+    desc: Enter the details of the sponsor you want to add. New sponsors will be available immediately for selection.
+    subDesc: Add new sponsor option. Users will be able to select this sponsor in the protocol submission form.
+    saveBtn: Add Sponsor
+    cancelBtn: Cancel
+    label: Name
+    placeholderText: Enter Sponsor Name
+    successText: Sponsor is successfully created!
+    errorText: Error creating the Sponsor!
+  statusSponsor:
+    title: Deactivate Sponsor
+    desc: Users will no longer be able to select this sponsor during protocol submission. Existing protocols linked to this sponsor will remain unaffected.
+    subDesc: You can reactivate it anytime.
+    successText: Sponsor status is successfully updated!
+    errorText: Error updating the Sponsor status!
+  deleteSponsor:
+    title: Remove Sponsor
+    desc: This sponsor will no longer be available for selection. Existing protocols linked to this sponsor will remain unaffected.
+    successText: Sponsor Registry successfully deleted!
+    errorText: Error Deleting the sponsor registry
+  status:
+    activate: Activate Sponsor
+    activateDesc: Users will be able to select this sponsor during protocol submission. Existing protocols linked to this sponsor will remain unaffected
+    deactivate: Deactivate Sponsor
+    deactivateDesc: Users will no longer be able to select this sponsor during protocol submission. Existing protocols linked to this sponsor will remain unaffected
+  buttons:
+    edit: Edit Sponsor
+    delete: Delete Sponsor
+
+buttonConfig:
+  deleteBtn: Confirm & Remove
+  cancelBtn: Cancel
+notificationTexts:
+  success: Success!
+  error: Error!
+
+generalSettings:
+  form:
+    label: Standard Appointment date for {{ IRC }}
+
+platformConfiguration:
+  ircLabel: '{{ IRC }} Approval'
+
+userDetailModalHeader:
+  header: '{{ IRC }} Memberships'
+
+userManagementFilterModal:
+  inputs:
+    label: '{{ IRC }} Role'
+
+userDetailModal:
+  columns:
+    header: '{{ IRC }} Name'
+  membership: '{{ IRC }} Memberships'
+  noMembership: No {{ IRC }} Memberships
+
+ircModal:
+  header: '{{ IRC }} Details'
+  title: '{{ IRC }} name'
+
+userDeactivateModal:
+  inputs:
+    placeholder: E.g., User is inactive for an extended period, No longer part of the institution, Violation of {{ IRC }} guidelines.
+  description: If you proceed, this {{ IRC }} will no longer have any Admin to manage its protocols, members, or meetings.
+
+userDeleteModal:
+  inputs:
+    placeholder: E.g., User is inactive for an extended period, No longer part of the institution, Violation of {{ IRC }} guidelines.
+
+brandingForm:
+  title: Branding & Logos
+  placeholder: '{{ IRC }}'
+  description: Customize the platform name, logos, and institutional branding. These changes will reflect across the platform and login pages.
+  uploadInput:
+    title: Upload Logos
+    info: Logo will appear in the platform header and login page. You can upload logo for national institutions.
+  portalName:
+    label: Portal Name
+    info: This name will be displayed across the platform and login screens.
+  platformName:
+    label: Platform Name
+    info: This title appears on the landing page to introduce your platform.
+  platformDescription:
+    label: Platform Description
+    info: Enter a short overview that explains the platform’s mission or key features.
+  ethicsName:
+    label: Name of Ethics Review Committee
+  erc:
+    label: Name of national organization governing Ethics Review Committees
+    info: This is the national authority overseeing ethics review committees
+  NationalHealthName:
+    label: Name of the National Ethics Review Committee
+    info: This is the national authority overseeing ethics review committees.
+  discardBtn: Discard Changes
+  saveBtn: Save Changes
+  imageError: Error uploading image
+  imageSuccess: Image uploaded successfully
+  logoUpload: Upload Logo
+
+generalSetting:
+  title: General Settings
+  description: Country and primary platform details.
+  email:
+    label: Support Email Address
+    info: Used for official platform communications and support.
+  language:
+    label: Default Language
+    info: This will be the default language for the platform interface. Users can change their personal language preference in settings.
+  renewalDuration:
+    label: Duration for which {{ IRC }} registration is granted (before renewal is required)
+    info: Defines how often institutions or users need to renew
+  renewWarning:
+    label: Renewal window opens
+    info: Defines how early {{ IRC }}s can initiate the renewal process before their registration expires.
+  standardAppointment:
+    label: Standard Appointment Duration Date
+  otpRequire:
+    label: Require OTP during sign-in
+    description: Enhance security by requiring a one-time password (OTP) during user login.
+  discardBtn: Discard Changes
+  saveBtn: Save Changes
+
+protocolSetting:
+  validation:
+    reviewDeadline:
+      minError: No. of days must be greater than 0
+      maxError: No. of days must be less than 100
+  generalSetting:
+    researchRequirement:
+      title: Research Team Requirement
+      nationalPi:
+        label: Require research Principal Investigator with platform country nationality
+        desc: The research protocol must include at least one Principal Investigator who holds the same nationality as the platform country.
+      nationalSupervisor:
+        label: Require at least one Supervisor or Principal Investigator with platform country nationality for Student Research
+        desc: The student research protocol must include at least one Supervisor or Principal Investigator who holds the same nationality as the platform country.
+    protocolRouting:
+      title: Protocol Routing
+      invertionalToNational:
+        label: Automatically Route Interventional Protocol to National Ethics Committee
+        desc: If the submitted protocol involves an interventional study (e.g., clinical trials, medical interventions), the system will automatically forward it to the National Ethics Committee for review and approval.
+      multisiteToNational:
+        label: Automatically Route Multi-site Protocol to National Ethics Committee
+        desc: When a protocol involves research conducted across multiple sites or institutions, it will be automatically routed to the National Ethics Committee to ensure centralized ethical oversight.
+      budgetThresoldToNational:
+        label: Automatically Route Protocol with Budget More than threshold to National Ethics Committee
+      protocolBudgetThresold:
+        label: National Ethics Committee
+        placeholder: Budget Threshold Numerical Field
+        helperText: Protocols with a total proposed budget exceeding a defined threshold amount will be automatically submitted to the National Ethics Committee for evaluation.
+      nonNationalPiSponsor:
+        label: Automatically Route Protocol with non-national Principal Investigator or Sponsor to National Ethics Committee
+        desc: If the Principal Investigator or the sponsoring organization is not of the platform country’s nationality, the protocol will be automatically routed to the National Ethics Committee for additional scrutiny.
+      invertionalToInvertional:
+        label: Automatically Route Interventional Protocol to IRCs with Interventional as Research Scope
+        desc: If a protocol involves interventional research, it will be routed only to IRCs that are authorized to review interventional studies based on their defined research scope.
+    verificationCriteria:
+      title: Verification & Approval Criteria
+      protocolPayment:
+        label: Require Payment Proof for Approval
+        desc: Submission approval will be contingent upon uploading or verifying valid proof of payment for the ethical review process.
+notificationEmail:
+  title: Notifications & Emails
+  description: Manage notification settings and official platform emails.
+  email:
+    label: Notifications Email Address
+    info: This email will be used for system-generated notification and communications.
+  discardBtn: Discard Changes
+  saveBtn: Save Changes
+
+notificationSetting:
+  title: Notification Settings
+  description: Manage notification settings and official platform emails.
+  settings: General Settings
+  discardBtn: Discard Changes
+  saveBtn: Save Changes
+  enable:
+    inAppNotifications: Enable In-App Notifications
+    emailNotifications: Enable Email Notifications
+  email:
+    settings: Email Settings
+    subject: Email Subject
+    content: Email Content
+    templateVariables: Template Variables
+  inApp:
+    notification:
+      settings: In-App Notification Settings
+      title: Notification Title
+      message: Notification Message
+  notification:
+    title: Notification Title
+    description: Notification Description
+  updateSuccess: Notification settings updated successfully
+
+appSetting:
+  numberFieldErrorMessage: Field must be a number
+  submitSuccessMessage: Updated successfully
+
+cmsPage:
+  title: Enter the title for this page
+  type: Please select the type
+  content: Enter the content here
+  saveButton: Save
+  edit: Edit Page
+  add: Add new Page
+  button: Add Page
+  delete:
+    title: Remove Cms Page?
+    desc: This action will remove thid cms page permanently!
+    success: Successfully Deleted the cms page!
+  notification:
+    success:
+      text: Cms page successfully updated!
+    error:
+      text: Error Updating the Cms page!
+
+platformValidation:
+  noNumbersAllowed: Please enter letters only. Numbers are not allowed.
+  portalRequired: Name is required.
+  portalMax: Name should not exceed 30 characters.
+  platformTitle: Name is required.
+  platformMax: Name should not exceed 50 characters.
+  platfromDescritpion: Description is required.
+  ercRequired: Name is required.
+  ercMax: Name should not exceed 20 characters.
+  nhrcRequired: Name is required.
+  nhrcMax: Name should not exceed 50 characters.
+  supportEmail: Please enter a valid email.
+  supportEmailRequried: Support email is required.
+  nationalOrganiztion: Name is required.
+  nationalMax: Name should not exceed 20 characters.
+  renewDurationRequire: Duration Before Renewal is required.
+  notifyBeforeRenew: Notify before renew date is required.
+  standardAppointmentDuration: Standard Appointment date is required.
+  adminTraingRequired: Training requirement for Admin is required.
+  chairTraingRequired: raining requirement for Chairs is required.
+  secretaryTraingRequired: Training requirement for Secretaries is required.
+  memberTraingRequired: Training requirement for Members is required.
+  maleFemaleIsRequired: Please enter at least one male and one female member.
+  minMale: Minimum number of male must be 1 or more.
+  minFemale: Minimum number of female must be 1 or more.
+  nonAffiliatedCount: Minimum number of Non-Affiliated members must be 1 or more.
+  minMember: Please enter the minimum number of IRC members. It must be at least 7.
+  ircMaxMemberJoin: Max number of IRCs must be between 1 and 5.
+  minResearchRequired: Minimum research required must be a number between 10 and 100.
+
+sessionTimeout:
+  warning:
+    title: Session Expiring Soon
+    message: 'You will be logged out in {{time}} due to inactivity.'
+    stayLoggedIn: Stay Logged In
+    logout: Logout

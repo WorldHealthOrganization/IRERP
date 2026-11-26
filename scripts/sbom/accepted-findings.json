@@ -1,0 +1,4 @@
+{
+  "$comment": "Vulnerabilities reviewed and accepted for release. Each entry needs an OSV or GHSA/CVE id, the npm package name, a written reason, who accepted it and when. Malicious packages (MAL-…) can never be accepted.",
+  "accepted": []
+}

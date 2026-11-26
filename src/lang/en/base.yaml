@@ -1,0 +1,146 @@
+brandName: ' {{ PORTAL_NAME }} '
+warning: Warning
+homepage:
+  login_signup: Login / Sign Up
+
+noData:
+  message: No {{ IRC }}s found matching your search criteria.
+  searchMessage: Try searching by {{ IRC }} name, institution name, or request type
+
+exploreRegistry:
+  table:
+    header: '{{ IRC }} name'
+  inputs:
+    placeholder: Search {{ IRC }} or Institution names
+  ircRegistry:
+    tabTitle: '{{ IRC }} Registry'
+    title: These {{ IRC }}s are approved by national {{ NHRC }}.
+  institute:
+    tabTitle: Research Institutes
+    title: Institutes
+    detail:
+      back: Back to Institutes
+      notFound: Institute Not Found
+      notFoundDescription: The requested institute record could not be loaded or no longer exists.
+      affiliatedResearchers: Affiliated Researchers
+      implementingSiteResearch: Implementing Site Research
+      noResearchers: No affiliated researchers found
+      noResearchersDesc: There are no public researchers affiliated with this institute.
+      noProtocols: No implementing site research found
+      noProtocolsDesc: This institute is not listed as an implementing site for any public protocols.
+      contactPerson: Contact Person
+      email: Email
+      phone: Phone
+      website: Website
+      researcherDetails: Researcher Details
+      noResearcherDetails: Researcher details could not be loaded
+      noResearcherDetailsDesc: This profile may no longer be part of the public directory.
+      involvedResearch: Involved Research
+      noApprovedResearch: No approved research found
+      noApprovedResearchDesc: This researcher is not currently linked to any approved research.
+      affiliations: 'Affiliations:'
+      technicalExpertise: Technical Expertise
+      backToResearchList: Back to research list
+  researcherRegistry:
+    tabTitle: Researchers Registry
+    title: Researcher Registry
+  memberRegistry:
+    tabTitle: '{{ IRC }}  Member Registry'
+    title: List of all {{ IRC }} functionaries
+
+memberRegistry:
+  header: Affilated {{ IRC }}(s)
+
+announcement:
+  title: News & Announcements
+  addBtn: Add Announcement
+  readMore: Read More
+  info: Stay informed with the latest updates, upcoming events, and
+    important announcements relevant to the Ethics Platform community.
+  editBtn: Edit
+  editAnnouncement: Edit Announcement
+  deleteAnnouncement: Delete Announcement
+  addAnnouncement:
+    publishBtn: Publish Announcement
+    discardBtn: Discard Changes
+    headerText: Add Announcement
+
+    formData:
+      announcementType: Announcement Type
+      visibility:
+        title: Visibility
+        public: Public
+        member: All {{ IRC }}s Members
+        admin: Admins Only
+      title: Title
+      startDate: Start Date
+      endDate: End Date
+      description: Description (Main Content)
+      switchText: Notify {{ IRC }} admins about this announcement
+  titleErrorMsg: Title is required
+  contentErrorMsg: Content is required
+  contentWhiteSpaceError: Content should not start with a space.
+  visibilityErrorMsg: Visibility is required
+  startDateErrorMsg: Start date is required
+  endDateErrorMsg: End date is required
+  announcementDelete:
+    title: Are you sure you want to delete this announcement?
+    descritpion:
+      This will permanently delete the announcement, remove visibility,
+      and cancel any related events.
+    deleteBtn: Delete
+    cancelBtn: Cancel
+
+noDataTable:
+  title: No matching {{ IRC }}s found
+  desc: Try searching by {{ IRC }} name, institution name, or request type.
+
+landingPage:
+  hero:
+    button: About {{ NHRC }}
+  objectives:
+    operational:
+      desc: Automate workflows with role-based access for {{ ERB }} and {{ IRC }}, saving time and effort.
+
+spoilerComponent:
+  show: Show More
+  hide: Hide
+
+comment:
+  placeholder: Add Comment
+  disclaimer:
+    secretary: Comments are flagged as actionable and sent to the researcher by default. Tick "Keep internal" to hide this comment from the researcher.
+    member: Your comment will be flagged as actionable for the researcher. Only the secretary can resolve it or keep it internal.
+  status:
+    internalSecretary: 'Internal: this comment is not visible to the researcher.'
+    internalMember: This comment has been kept internal by the secretary and is not sent to the researcher.
+
+common:
+  buttons:
+    submit: Submit
+    cancel: Cancel
+    save: Save
+
+  labels:
+    remarks: Remarks
+
+  placeholders:
+    remarks: Enter your remarks here...
+
+footer:
+  tagline: Integrated Research Ethics Review Platform
+  description: >-
+    The Nepal Health Research Council (NHRC) is the national apex body responsible for promoting, coordinating, regulating, and conducting health research in Nepal while ensuring the highest ethical and scientific standards. It was established under the Nepal Health Research Council Act, 1991 (2047 BS). Prior to its establishment, the Nepal Medical Research Committee (NMRC) was formed under the Ministry of Health in 1982 AD (2039 BS) to coordinate medical research activities in the country. The NMRC was subsequently restructured into the Nepal Health Research Council to strengthen the national health research system and ethical oversight    instead of this The Nepal Health Research Council is a national apical body responsible for providing scientific study and quality health research in the country with the highest level of ethical standards. It started as a Nepal Health Research Committee under the Ministry of Health, chaired by the Secretary of Health in 1982 AD (BS 2039).  and also add the logo of NHRC and gov.
+  quickLinks: Quick Links
+  termsPrivacy: Terms & Privacy
+  supportedBy: Supported By
+  developedBy: Developed By
+  aboutNhrc: About {{ nhrcName }}
+  registries: Registries
+  researchRegistry: Research Registry
+  newsAnnouncements: News & Announcements
+  faqs: FAQs
+  contactUs: Contact Us
+  termsOfService: Terms of Service
+  privacyPolicy: Privacy Policy
+  rightsReserved: '{{ organization }}. All rights reserved. © {{ year }}'

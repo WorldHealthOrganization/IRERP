@@ -1,0 +1,520 @@
+followUpModal:
+  description: Provide any relevant details or instructions for the {{ IRC }} Admin.
+  placeHolderNotes: Write your notes for {{ IRC }} Admin
+
+ircMenu:
+  resign: Resign From {{ IRC }}
+  deactivateIrc: Deactivate {{ IRC }}
+  deleteIrc: Delete {{ IRC }}
+  configureBankDetails: Configure Bank Details
+
+ircGetStarted:
+  ircRegister:
+    title: Register a New {{ IRC }}
+    description: If you are establishing a new {{ IRC }} and need to submit its details for registration. This process includes providing information about the institution, {{ IRC }} membership, and supporting documents.
+  onboardRegister:
+    title: Onboard Existing {{ IRC }}
+    description: If your {{ IRC }} is already approved by the {{ NHRC }} and you need to bring it onto the platform. This process includes verifying existing approvals, uploading required documents, and ensuring compliance with current guidelines.
+completeIrcRegister:
+  title: Institutional Profile
+  description: Provide the details of the institution where the {{ IRC }} is or will be based.<br/>Attach relevant documents, such as an authority letter, and specify the legal nature, type, and official website of the institution to complete this step.
+  authorityLetterSample: Authority Letter Sample
+  authorityLetterSampleDescription: Download official authority letter sample template to use as a reference while preparing yours.
+  downloadSample: Download Sample
+  steps:
+    institutionalDetails:
+      title: Institution Details
+      website: Website <Text>(optional)</Text>
+    ircDetails:
+      title: '{{ IRC }} Details'
+      label: '{{ IRC }} Name'
+      description: Provide detailed information about the proposed {{ IRC }}.
+      headInstitute:
+        instituteHeadTitle: Head of Institution
+        departmentHeadTitle: Head of Department
+        firstname:
+          label: First Name
+          placeholder: Enter the first name
+        middlename:
+          label: Middle Name <Text>(optional)</Text>
+          placeholder: Enter the middle name
+        lastname:
+          label: Last Name
+          placeholder: Enter the last Name
+        designation:
+          label: Designation
+          placeholder: e.g., Dean, Managing Director, Principal
+        email:
+          label: Email Address
+          placeholder: Enter email address
+        phone:
+          label: Phone Number
+          placeholder: Enter the official phone number
+      primaryContact:
+        title: Primary Contact for the IRC
+        label: Primary contact is the same as the head of the institute/department
+    jurisdictionScope:
+      title: Jurisdiction Scope
+      specific_department:
+        text: Specific Department
+        subText: Entire Institution
+      irc_departmentname:
+        label: Enter the Department Name
+        placeholder: eg. Department of Bio Chemistry
+      irc_departmenturl:
+        label: Enter the Department Website <Text> (optional)<Text/>
+        placeholder: 'eg. www.example.com/department-of-biochemistry'
+    facultyResearchResources:
+      title: Faculty and Research Resources
+      facultyInvolved: Faculty Involved in Research
+      facultyTrained: Faculty Trained in Research Ethics
+      facultyWithPhDs: Faculty with PhDs / MDs / MPhils
+      annualResearchBudget: Annual Research Budget
+    researchProfile:
+      title: Research Profile
+      description: Describe your institution's research activities
+      researchEngagement:
+        title: Research Engagement
+researchConducted:
+  title: Type of Research Conducted
+  biomedical_non_intervention:
+    label: Non-intervention biomedical or health research
+    description: Includes observational, survey-based, or retrospective studies.
+  clinical_trials_include:
+    label: Clinical trials (including Phase 1)
+    description: Involves human participants in clinical trial settings, including early-stage trials.
+  clinical_trial_excludes:
+    label: Clinical trials (excluding Phase 1)
+    description: Includes clinical trials beyond the initial safety-testing phase.
+researchScope:
+  title: Research Scope for Review of the {{ IRC }}
+  research_non_invertion:
+    label: Non-intervention
+    description: This {{ IRC }} will oversee non-interventional biomedical or health research.
+  research_invertion:
+    label: Intervention (clinical trial)
+    description: This {{ IRC }} will oversee clinical trials, including intervention studies.
+    ircDetails:
+      headInstitute:
+        title: Head of Institute/Department
+        subTitle: Primary Contact
+        firstName: First Name
+        firstNamePlaceholder: Enter the first name
+        middleName: Middle Name
+        middleNamePlaceholder: Enter the middle name
+        lastName: Last Name
+        lastNamePlaceholder: Enter the last name
+        designation: Designation
+        designationPlaceholder: e.g., Managing Director
+        email: Email
+        emailPlaceholder: e.g., head@example.edu
+        phone: Phone
+        phonePlaceholder: e.g., +977-1234567890
+
+ircDocument:
+  helperText: Add any specific notes or additional details to support your application. For example, you can request expedited processing if your {{ IRC }} is time-sensitive.
+
+institution:
+  title: Institution
+  placeholder: Select Institution
+  namePlaceholder: Enter Institution Name
+  addNew: 'Add "{{name}}"'
+  noResults: No matching institution found
+  duplicateWarning:
+    title: Institution already exists
+    description: The institutions below are already on the platform, either by a similar name or at the same address. Select one if that is what you meant to enter.
+    reasonName: similar name
+    reasonAddress: same address
+    reasonContact: same contact details
+    useThis: Use this institution
+  workingStatus: Current Status within the institution
+  workingStatusValues:
+    faculty: Faculty
+    staff: Staff
+    student: Student
+    administrativeStaff: Administrative Staff
+    other: Other
+
+completeIrcRegisterProfile:
+  steps:
+    institutionalProfile:
+      title: Institutional Profile
+    researchProfile:
+      title: Research Profile
+    ircProfile:
+      title: IRC Details
+    membershipProfile:
+      title: Membership
+    ircDocumentsProfile:
+      title: Supporting Documents
+      description: Attach a signed letter from your institution’s head authorizing you to register this {{ IRC }}.
+
+postApproval:
+  text: Provide proof of payment for {{ IRC }} registration fees.
+
+ircRegisterDocument:
+  title: Supporting Documents
+  description: Provide the necessary documentation to support your {{ IRC }} registration. These documents will confirm institutional commitment, and the adequacy of your infrastructure for {{ IRC }} operations.
+  step:
+    commitment_letter:
+      label: Commitment Letter
+      description: Upload a signed letter from the head of your institution confirming their commitment to provide the necessary human and financial resources essential for the proper functioning of the {{ IRC }}.
+      button: Upload Commitment Letter
+    upload_payment:
+      label: Upload Payment Proof
+      description: Provide an organizational chart showing the structure of the IRC its members, and how it fits within your institution.
+      button: Upload Commitment Letter
+    office_photos:
+      label: Office Space Photos
+      description: Provide photos of your institution and {{ IRC }} office to confirm the availability and functionality of the workspace.
+      button: Upload Photos
+    meeting_room_photos:
+      label: Meeting Rooms Photos
+      description: Share photos of your meeting rooms to confirm they are ready and accessible for {{ IRC }} operations.
+      button: Upload Photos
+    storage_facility_photos:
+      label: Storage Facilities Photos
+      description: Upload photos to demonstrate that your storage facilities meet the required standards for {{ IRC }} materials.
+      button: Upload Photos
+    submission_notes:
+      label: Submission Notes
+      description: Add any specific notes or additional details to support your application
+      placeholder: E.g., Request expedited processing due to urgent timelines
+    payment_proof:
+      label: Upload Payment Proof
+      description: Provide proof of payment for {{ IRC }} registration fees.
+      button: Upload Payment Proof
+
+irc:
+  validations:
+    irc_name: IRC name is required
+    name_length: IRC name is too long. The maximum allowed length is 255 characters.
+    juridiction_department_name_length: Department name is too long. The maximum allowed length is 155 characters.
+    juridiction_department_url_length: Department URL is too long. The maximum allowed length is 255 characters.
+    no_leading_spaces: Name cannot start with a space.
+    country: Country is required!
+    state: State is required!
+    city: City is required!
+    street_address_too_long: Street address is too long.
+    room_no_too_long: Room number is too long.
+    street_address: Street address is required!
+    research_scope: Atleast one Research scope must be selected.
+    research_types: Atleast one Research type must be selected.
+    juridiction_department_name: Department name is required!
+    email: Email is required
+    phone: Phone number must be exactly 10 digits
+    phoneRequired: Phone number is required.
+    invalid_number: 'Please enter a valid phone number.'
+    invalid_digits: 'Phone number must contain only digits.'
+    too_short: 'Phone number is too short. Minimum 8 digits required.'
+    too_long: 'Phone number is too long. Maximum 15 digits allowed.'
+    institution: Institution is required
+    room_no: Room number is required
+    website: Website must be 255 characters or fewer
+ircAddressDetails:
+  inputs:
+    label: The {{ IRC }} is located outside the institution
+
+completeCardStatus:
+  title: Visit Completion Notes
+  completedBy: Mark as completed by
+  performedBy: Visit Performed by
+  amountPaid: Payment made to the individual(s) conducting this visit
+  visitedOn: Visited on
+cancelCardStatus:
+  title: Reason for cancellation
+  cancelledBy: Cancelled by
+cancelModal:
+  title: Cancel Physical Visit
+  desc: Are you sure you want to cancel the physical visit? This action will be logged.
+  notes:
+    label: Reason for cancellation
+    placeholder: Write a reason...
+  button:
+    confirm: Confirm Cancellation
+    back: Go Back
+
+completeModal:
+  title: Mark Physical Visit as Done
+  desc: Confirm that the physical visit has been completed. Add any relevant notes and upload supporting documents if necessary.
+  inputs:
+    date:
+      label: Visit Date
+      placeholder:
+    performedBy:
+      label: Visit Performed By
+      placeholder: Enter the name of the person(s) who conducted the visit
+    visitDetails:
+      label: Add visit details
+      placeholder: Write your notes...
+  button:
+    confirm: Confirm Completion
+    back: Go back
+scheduleModal:
+  title: Schedule Physical Visit
+  desc: You are about to mark this {{ IRC }} for a physical visit. You may add a note for additional details.
+  inputs:
+    date:
+      label: Scheduled Date
+      placeholder:
+    note:
+      label: Add a note <Text>(optional)</Text>
+      placeholder: Write your notes...
+  buttons:
+    schedule: Schedule Physical visit
+    cancel: Cancel
+
+pendingCardStatus:
+  title: Visit Initiation Notes
+  initiatedBy: Initiated by
+  scheduleDateText: Scheduled Date
+  initiateDateText: Physical Visit Initiated
+  cancelBtn: Cancel visit
+  doneBtn: Mark as Done
+
+physicalVisit:
+  title: Physical Visits Log
+  desc: Track and manage all physical visits conducted for this {{ IRC }}.
+  validation:
+    visitPerformedBy: Visit Performed By should not exceed 255 characters.
+  attachment:
+    title: Attached documents
+  buttonText:
+    title: Schedule Physical Visit
+    hoverTextTitle: A physical visit is already scheduled.
+    hoverTextDesc: Please complete or cancel the pending visit before scheduling a new one.
+
+  card:
+    action:
+      title: Action Required
+    title: Physical Visit is Mandatory
+    systemFlagged: System-Flagged
+    desc: A physical visit must be conducted before this submission can proceed.
+    subDesc: Super Admins are required to schedule and complete the visit to verify compliance and eligibility.
+    listone: Once the visit is marked as done, the submission can move to the next review stage
+    listtwo: For transparency, all visits will be logged under the "Physical Visits" tab.
+status:
+  cancelled: cancelled
+  pending: pending
+  completed: completed
+
+resignModal:
+  title: You're about to resign from this {{ IRC }}.
+  subtitle: Once you resign, you won’t be able to access this {{ IRC }}’s discussions, documents, or protocols.
+  description: Make sure you’ve completed any pending responsibilities before continuing.
+  continueBtn: Proceed to Resignation
+  cancelBtn: Cancel
+resignConfirmationModal:
+  title: Are you sure you want to resign from this {{ IRC }}?
+  subtitle: Once confirmed, you’ll lose access to this committee. This action cannot be undone.
+  continueBtn: Yes, Resign
+  cancelBtn: Cancel Resignation
+resignMemberModal:
+  title: You're the only admin in this {{ IRC }}.
+  description: To keep the committee operational, please assign another admin from the Membership page before resigning.
+  btn: Go to Membership Page
+resignSuccessModal:
+  title: You’ve successfully resigned from
+  subtitle: You no longer have access to committee activities or assigned protocols.
+  info: Resigned by mistake? Contact an {{ IRC }} admin to request reinstatement.
+  btn: Back to Dashboard
+
+deleteIrcModal:
+  title: Delete {{ IRC }} Permanently?
+  text: This action is irreversible. Deleting this {{ IRC }} will permanently remove all associated data, including protocols, memberships, and documents.
+  warningText: Warning
+  warningSubtext: This cannot be undone. If you need to suspend activity instead, consider deactivating the {{ IRC }}.
+  confirmationText: Are you sure you want to delete this {{ IRC }}?
+  note: Add Note
+  confirmationBtn: Permanently Delete {{ IRC }}
+  cancelBtn: Cancel
+  errorMsg: Reason for deletion is required to proceed.
+
+deactivateIrcModal:
+  title: Deactivate {{ IRC }}
+  subtitle: This {{ IRC }} will be temporarily deactivated. Members will lose access until it is reactivated. No data will be lost.
+  confirmationText: Are you sure you want to proceed?
+  note: Add Note
+  deactivateBtn: Deactivate
+  cancelBtn: Cancel
+  errorMsg: Reason for deactivation is required to proceed.
+  dateRequireMsg: Date is required
+
+allIrcs:
+  title: All {{ IRC }}s
+  inputs:
+    placeholder: Search for {{ IRC }}s...
+  header: '{{ IRC }} Name'
+
+ircAddress:
+  title: Address of {{ IRC }}
+
+manageRole:
+  columnHeader: '{{ IRC }} Details'
+  title: Manage {{ IRC }} Role Permissions
+  description: Customize access levels for each role within this {{ IRC }}. Select which tabs and actions are available for each role.
+
+ircApproval:
+  title: '{{ IRC }} Approval'
+  description: Configure approval rules for Institutional Review Committees, including mandatory training, membership criteria, and verification steps.
+  roleBaseTraining:
+    title: Role-Based Mandatory Training
+    helper: Research Ethics is mandatory by default for all {{ IRC }} Functionaries (Admin, Secretary, Chair & Members) and other roles such as PIs (Principal Investigators) and Co-PIs (Co-Principal Investigators)
+    adminLabel: Training requirement for Admin
+    chairLabel: Training requirement for Chairs
+    secretaryLabel: Training requirement for Secretaries
+    memberLabel: Training requirement for Members
+  membership:
+    title: Membership Requirements
+  memberInput:
+    minInputLabel: Minimum Number of Members
+    maxInputLabel: Maximum Number of Members
+    info: Define the minimum and maximum number of members required for an {{ IRC }}.
+  requireNon:
+    label: Require Non-Affiliated Members
+    inputLabel: Number of Required Non-Affiliated Members
+    info: Non-affiliated members are external reviewers with no institutional ties.
+  requireGender:
+    label: Require Gender Diversity
+    maleInputLabel: Minimum Number of Male Members
+    femaleInputLabel: Minimum Number of Female Members
+    info: Ensure diverse representation by requiring a minimum number of members from each gender.
+  requireOddMember:
+    label: Require Odd Number of Members
+    description: An odd number of members ensures no tied votes during decision-making
+  participantLimit:
+    title: '{{ IRC }} Participation Limits'
+    maxLabel: Maximum {{ IRC }}s a Member Can Join
+  restrict:
+    Label: Restrict how many IRCs a user can participate in based on their role.
+    description: Maximum IRCs a Member can Hold a Specific Role In
+    adminLabel: Admin
+    chairLabel: Chair
+    secretaryLabel: Secretary
+  minResearch:
+    label: Minimum number of researches requirement for an institute
+  minResearchField:
+    label: Minimum number of researches
+  verification:
+    title: Verification & Approval Criteria
+    paymentLabel: Require Payment Proof for Approval
+    paymentDescription: Applicants must provide payment proof before their {{ IRC }} membership is approved.
+    physicalLabel: Require Physical Visit Before Approval
+    physicalDescription: A physical visit verification may be required before final approval.
+    paymentPhysicalVisit: Payment for physical visits are required
+  paymentToggle: A payment is required while confirming the physical visit.
+  discardBtn: Discard Changes
+  saveBtn: Save Changes
+
+awaitingIrcResponse:
+  title: Awaiting {{ IRC }} Admin’s Response
+  description: This submission is currently on hold due to unresolved flagged items. Please wait for the {{ IRC }} Admin to address the required updates.
+  subDesc: Once the {{ IRC }} Admin resolves the flagged items and submits updates, you will be notified to proceed with the next review step.
+
+markPhysicalVisit:
+  description: This {{ IRC }} has been scheduled for a physical visit.
+
+ircApplicationRejected:
+  description: Your {{ IRC }} submission was reviewed but did not meet the current registration criteria.
+
+ircApplicationInactive:
+  title: '{{ IRC }} Deactivated'
+  description: This {{ IRC }} has been marked as Inactived. All relevant members have been notified.
+  subDesc: This action has been logged in the system, and the {{ IRC }} has been moved to the Inactive {{ IRC }} Registry.
+
+systemValidationIssueModal:
+  title: System-Flagged Issues
+  description:
+    The system has automatically flagged the following issues in the {{ IRC }}
+    submission. These must be resolved by the {{ IRC }} Admin before the
+    submission can proceed to the next stage.
+activityTimeline:
+  title: Activity Timeline
+  card:
+    title: System
+    subTitle: Pending System Validation Issues
+    description: The {{ IRC }} Admin must address system validation issues to
+      proceed with the submission.
+activityTimelineDetail:
+  title: Activity Timeline Details
+  description: The {{ IRC }} has submitted updates for the flagged follow-up items.
+activeSummaryContent:
+  header: Keep your institutional profile up to date!
+  cardTitle: '{{ IRC }} Renewal Due Soon'
+  cardSubTitle: Your {{ IRC }} registration expires in 3 months.
+  cardDesc: Stay compliant by renewing early to avoid disruptions.
+  tenureExpiringTitle: Tenure Expiring Soon
+  tenureExpiringSelfManagedDescription: Your tenure as {{ role }} for {{ IRC }} ends on {{ endDate }} ({{ remaining }} remaining). As an {{ IRC }} admin, you can extend your tenure or reappoint yourself.
+  tenureExpiringAdminManagedDescription: Your tenure as {{ role }} for {{ IRC }} ends on {{ endDate }} ({{ remaining }} remaining). Your {{ IRC }} admin will manage your reappointment or tenure extension.
+  tenureExpiredTitle: Tenure Expired
+  tenureExpiredSelfManagedDescription: Your tenure as {{ role }} for {{ IRC }} ended on {{ endDate }}. As an {{ IRC }} admin, you can extend your tenure or reappoint yourself to continue.
+  tenureExpiredAdminManagedDescription: Your tenure as {{ role }} for {{ IRC }} ended on {{ endDate }}. Please contact your {{ IRC }} admin to manage your reappointment or tenure extension.
+  tenureExpiredManageDescription: Your tenure as {{ role }} for {{ IRC }} ended on {{ endDate }}. As an {{ IRC }} admin, you can extend your tenure or assign a new admin to continue.
+  tenureManageMembershipCta: Manage Membership
+  manageTenureCta: Manage Tenure
+  manageTenure:
+    title: Manage Tenure
+    description: Your tenure as an admin of {{ IRC }} has ended. Choose to extend your tenure or assign a new admin.
+    modeExtend: Extend Tenure
+    modeAssign: Assign New Admin
+    roleLabel: Assign as
+    searchPlaceholderAdmin: Search for users to enroll as Admin
+    searchPlaceholderSecretaryAdmin: Search for users to enroll as Secretary & Admin
+    assign: Assign
+    expiryDateLabel: New Expiry Date
+    reasonLabel: Reason (optional)
+    cancel: Cancel
+    extendSubmit: Extend Tenure
+    extendSuccessTitle: Tenure Extended
+    extendSuccessMessage: Your tenure has been extended successfully.
+    assignSuccessTitle: New Admin Assigned
+    assignSuccessMessage: A new admin has been assigned successfully.
+    assignConfirmTitle: Assign New Admin
+    assignConfirmDescription: Confirm the appointment details for {{ name }} as {{ role }} of {{ IRC }}.
+    assignConfirmNote: Once confirmed, {{ name }} will take over the management of {{ IRC }} as {{ role }} and you will no longer have access to this IRC.
+    appointmentDateMissing: Please select appointment start and end dates.
+    appointmentLetterLabel: Appointment Letter
+    appointmentLetterButton: Appointment Letter
+    confirmAssign: Confirm & Assign
+
+ircConfig:
+  menuLabel: Configure Settings
+  decisionLetter:
+    title: Configure Decision Letter Template
+    description: Design the template for the {{ IRC }} decision letter. Use variables below to insert dynamic values.
+    variablesTitle: Available Variables
+    editorLabel: Decision Letter Template
+    saveBtn: Save Changes
+    cancelBtn: Cancel
+    successMsg: Decision letter template saved successfully
+    copyMsg: '{{ variable }} copied to clipboard'
+
+configureBankDetails:
+  title: Configure Bank Details
+  description: Researchers use these bank details to pay their protocol processing fee. You can add one or more bank accounts for the IRC. Add the account and (optionally) a QR code so they can pay easily.
+  bankDetailsLabel: Bank {{bank}}
+  bankName: Bank Name
+  bankNamePlaceholder: Enter the bank name
+  bankNameRequired: Bank name is required
+  accountName: Account Name
+  accountNamePlaceholder: Enter the account holder name
+  accountNameRequired: Account name is required
+  accountNumber: Account Number
+  accountNumberPlaceholder: Enter the account number
+  accountNumberRequired: Account number is required
+  accountNumberInvalid: Account number must contain digits only
+  accountNumberTooLong: Account number must be at most 30 digits
+  accountQr: Account QR Code (optional)
+  accountQrDescription: Upload the bank's QR code so researchers can scan and pay directly.
+  accountQrPlaceholder: Upload QR code image
+  accountQrInvalid: Please select a valid QR code format
+  freeForStudentProtocol: Free for student protocols
+  freeForStudentProtocolDescription: Waive the protocol processing fee for student-led research protocols.
+  freeForNonStudentProtocol: Free for non-student protocols
+  freeForNonStudentProtocolDescription: Waive the protocol processing fee for non-student research protocols.
+  addBankBtn: Add Bank
+  removeBankBtn: Remove Bank
+  bankDetailsRequired: Add at least one bank account
+  cancelBtn: Cancel
+  saveBtn: Save Details
+  successMsg: Bank details configured successfully

@@ -1,0 +1,47 @@
+.membershipTable {
+  --sn-column-width: 64px;
+}
+
+.membershipTable :global(table) {
+  width: max-content !important;
+  min-width: 100%;
+}
+
+.membershipTable :global(th:nth-child(1)),
+.membershipTable :global(td:nth-child(1)),
+.membershipTable :global(th:nth-child(2)),
+.membershipTable :global(td:nth-child(2)) {
+  position: sticky;
+  z-index: 10;
+  background-clip: padding-box;
+}
+
+.membershipTable :global(th:nth-child(1)),
+.membershipTable :global(td:nth-child(1)) {
+  left: 0;
+  width: var(--sn-column-width);
+  min-width: var(--sn-column-width);
+  max-width: var(--sn-column-width);
+  text-align: center;
+}
+
+.membershipTable :global(th:nth-child(2)),
+.membershipTable :global(td:nth-child(2)) {
+  left: var(--sn-column-width);
+  box-shadow: 2px 0 2px -2px var(--mantine-color-gray-4);
+}
+
+.membershipTable :global(th:nth-child(1)),
+.membershipTable :global(th:nth-child(2)) {
+  z-index: 11;
+  background-color: var(--mantine-color-gray-0);
+}
+
+.membershipTable :global(td:nth-child(1)),
+.membershipTable :global(td:nth-child(2)) {
+  isolation: isolate;
+  background-color: var(
+    --membership-row-background,
+    var(--mantine-color-body)
+  ) !important;
+}

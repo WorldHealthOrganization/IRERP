@@ -1,0 +1,55 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`<AuditLog /> Component > matches snapshot 1`] = `
+<div
+  aria-label="Audit logs"
+  role="table"
+>
+  <div
+    role="rowgroup"
+  >
+    <div
+      role="row"
+    >
+      <div
+        role="columnheader"
+      >
+        Action
+      </div>
+      <div
+        role="columnheader"
+      >
+        User
+      </div>
+      <div
+        role="columnheader"
+      >
+        Date
+      </div>
+    </div>
+  </div>
+  <div
+    role="rowgroup"
+  >
+    <div
+      role="row"
+    >
+      <div
+        role="cell"
+      >
+        User login
+      </div>
+      <div
+        role="cell"
+      >
+        admin@example.com
+      </div>
+      <div
+        role="cell"
+      >
+        2023-06-15
+      </div>
+    </div>
+  </div>
+</div>
+`;

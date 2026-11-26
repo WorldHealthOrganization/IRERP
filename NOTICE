@@ -1,0 +1,94 @@
+NOTICE
+
+Integrated Research Ethics Review Platform (IRERP)
+
+Copyright (c) 2024-2026 World Health Organization (WHO)
+
+IRERP is an open-source software project originated and stewarded by the
+World Health Organization (WHO).
+
+This software is licensed under the Apache License, Version 2.0. A copy of
+the License should accompany this distribution and is also available at:
+
+https://www.apache.org/licenses/LICENSE-2.0
+
+Project Attribution
+-------------------
+
+IRERP was conceived and developed under the leadership of WHO to support
+digitalization of research ethics review and research governance processes at
+the national level.
+
+Software architecture, software engineering, testing and technical
+implementation were undertaken by Young Minds Creation Pvt. Ltd. under
+contract with WHO.
+
+The platform was initially piloted and validated in collaboration with the
+Nepal Health Research Council (NHRC).
+
+Development of IRERP was supported through funding provided by the European &
+Developing Countries Clinical Trials Partnership (EDCTP2) programme supported
+by the European Union (Grant No. CSA2023WHO-3454-WHORCT), with additional
+support from the UK National Institute for Health Research (NIHR) using UK aid
+from the Government of the United Kingdom of Great Britain and Northern
+Ireland.
+
+WHO Name, Emblem and Branding
+-----------------------------
+
+Nothing in this software, the Apache License 2.0, or any associated
+documentation grants any right to use the name, acronym, emblem, logo,
+trademarks or other official identifiers of WHO.
+
+Use of WHO's name, acronym, emblem, logo or other official identifiers
+requires prior written authorization from WHO.
+
+Any modified version, derivative work or redistribution of this software must
+not imply WHO endorsement, certification, approval, sponsorship or affiliation
+unless explicitly authorized by WHO in writing.
+
+Content Not Covered by the Apache License
+-----------------------------------------
+
+The landing-page photographs (src/assets/landingPage/banner/) and the sample
+authority letter (src/assets/authority-letter-sample.docx) are (c) Nepal
+Health Research Council and are licensed under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0).
+
+The WHO emblem (public/branding/who-logo.svg), the Nepal Health Research
+Council seal (public/favicon.ico) and the Young Minds Creation logo
+(public/branding/ym-logo.svg) belong to their owners and are not licensed for
+reuse.
+
+A machine-readable list of the copyright and licence of every file is provided
+in REUSE.toml.
+
+Third-Party Components
+----------------------
+
+This software includes third-party open-source components that are subject to
+their respective copyright notices and licensing terms.
+
+Details are provided in the accompanying THIRD_PARTY_NOTICES file and Software
+Bill of Materials (SBOM), where available.
+
+Data Stewardship and Responsibility
+-----------------------------------
+
+Responsibility for data created, submitted, stored or processed through an
+implementation of IRERP remains with the implementing organization, subject to
+applicable laws, regulations and institutional policies.
+
+WHO does not acquire rights in or control over data generated through local
+deployments unless otherwise agreed in writing.
+
+Redistribution and Attribution
+------------------------------
+
+Redistributions of this software must preserve applicable copyright notices,
+Apache License 2.0 notices, this NOTICE file, and any required third-party
+notices.
+
+Organizations modifying the software should clearly identify their
+modifications and distinguish modified versions from the original
+WHO-sponsored release.
