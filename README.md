@@ -23,7 +23,7 @@ National research councils, research ethics committees, institutional review boa
 IRERP consists of two components:
 
 - **Frontend** (this repository): the web application users work in. A React single-page application.
-- **Backend** ([`ym-nepal/irerp-backend`](https://github.com/ym-nepal/irerp-backend)): the REST API, background jobs and database. Python, Django, Django REST Framework, PostgreSQL, Celery and Redis.
+- **Backend** (separate repository): the REST API, background jobs and database. Python, Django, Django REST Framework, PostgreSQL, Celery and Redis. The backend is published separately from this repository; see its own README for installation and setup.
 
 The frontend needs a running backend.
 
@@ -31,7 +31,7 @@ The frontend needs a running backend.
 
 ### 1. Start the backend
 
-Follow the backend's [quick start](https://github.com/ym-nepal/irerp-backend#quick-start-docker). It runs the API with Docker on <http://localhost:8000>, with interactive API documentation at <http://localhost:8000/api/swagger/>.
+Set up and start the IRERP backend by following the quick start in its own README. It runs the API with Docker on <http://localhost:8000>, with interactive API documentation at <http://localhost:8000/api/swagger/>.
 
 ### 2. Create a test account
 
@@ -64,12 +64,12 @@ The application works without any third-party service. Two optional ones can be 
 
 ## Documentation
 
-| Guide                                                                     |                                                                                                                                                    |
-| ------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [Configuration](docs/configuration.md)                                    | All `VITE_*` settings: API URL, language, reCAPTCHA, branding, contact details                                                                     |
-| [Deployment](docs/deployment.md)                                          | Building and serving the application in production                                                                                                 |
-| [Architecture](docs/architecture.md)                                      | How the frontend code is organised (React 18, TypeScript, Vite, Mantine 7, Redux Toolkit, TanStack Query, React Router 7, i18next, Tiptap, Vitest) |
-| [Backend documentation](https://github.com/ym-nepal/irerp-backend#readme) | Backend installation, configuration, deployment and API documentation                                                                              |
+| Guide                                  |                                                                                                                                                    |
+| -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [Configuration](docs/configuration.md) | All `VITE_*` settings: API URL, language, reCAPTCHA, branding, contact details                                                                     |
+| [Deployment](docs/deployment.md)       | Building and serving the application in production                                                                                                 |
+| [Architecture](docs/architecture.md)   | How the frontend code is organised (React 18, TypeScript, Vite, Mantine 7, Redux Toolkit, TanStack Query, React Router 7, i18next, Tiptap, Vitest) |
+| Backend documentation                  | In the README of the separate IRERP backend repository: installation, configuration, deployment and API documentation                              |
 
 ## How to contribute
 
